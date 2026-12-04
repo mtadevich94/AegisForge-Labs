@@ -31,7 +31,8 @@ DHCP is off on purpose, so every VM gets a **static** address and nothing drifts
 | `10.10.10.50` | **VULN01** | Nessus Essentials scanner (Vulnerability Management Challenge) |
 | `10.10.10.51` | Linux lab VM (optional) | Second adapter on `GielinorNAT`, added for scanning; its SSH port-forward stays on Adapter 1 |
 | `10.10.10.52`–`.59` | *reserved* | Additional Linux hosts |
-| `10.10.10.60`–`.99` | *reserved* | Future labs. **Do not assign `.66`** (below) |
+| `10.10.10.60` | **SIEM01** | Wazuh SIEM (Build the SIEM) |
+| `10.10.10.61`–`.99` | *reserved* | Future labs. **Do not assign `.66`** (below) |
 | `10.10.10.66` | *do not assign* | Appears inside the Packet Watch pcaps as a suspicious host; reusing it would confuse the exercises |
 | `10.10.10.100`–`.254` | free | Scratch VMs of your own |
 
@@ -57,7 +58,7 @@ DHCP is off on purpose, so every VM gets a **static** address and nothing drifts
 | Name | Intended address | Status |
 |---|---|---|
 | KALI01 | within `10.30.0.0/16` | Reserved, no build card |
-| SIEM01 | within `10.30.0.0/16` | Reserved, no build card |
+| SIEM01 | `10.10.10.60` on `GielinorNAT` | Built, so it can collect from the flat realm without a router. See the table above |
 | TARGET01 | within `10.30.0.0/16` | Reserved, no build card |
 
 Exact addresses are assigned when the lab that builds them is written. Nothing in `10.10.x.x` or `10.20.x.x` will be renumbered to make room.

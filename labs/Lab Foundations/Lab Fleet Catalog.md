@@ -18,7 +18,7 @@ Every VM in the AegisForge lab environment. For build steps and verify commands,
 | **ADM01** | 🆕 | Ubuntu Server 24.04 | 1 GB | 10 GB | `realm-citadel` | `10.20.30.10` | [ADM01](VM%20Cards/ADM01.md) |
 | **VULN01** | ✅ | Ubuntu Server 24.04 | 4 GB | 30 GB | `GielinorNAT` | `10.10.10.50` | [VULN01](VM%20Cards/VULN01.md) |
 | **KALI01** | 🕓 | Kali Linux | TBD | TBD | TBD | reserved, see registry | [Reserved](VM%20Cards/Reserved.md) |
-| **SIEM01** | 🕓 | TBD (Security Onion / Elastic stack) | TBD | TBD | TBD | reserved, see registry | [Reserved](VM%20Cards/Reserved.md) |
+| **SIEM01** | ✅ | Ubuntu Server 24.04 (Wazuh) | 8 GB | 60 GB | `GielinorNAT` | `10.10.10.60` | [SIEM01](VM%20Cards/SIEM01.md) |
 | **TARGET01** | 🕓 | TBD (deliberately vulnerable host) | TBD | TBD | TBD | reserved, see registry | [Reserved](VM%20Cards/Reserved.md) |
 
 > RAM figures are what each lab guide uses. Adding them up for the labs you're running at the same time gives your host budget — see the table at the bottom of **VirtualBox and GielinorNAT.md**.
@@ -41,6 +41,8 @@ Every VM in the AegisForge lab environment. For build steps and verify commands,
 | **OPNsense Benchmark Challenge** (Networking) | | | ✔ | ○ | | ✔ | ✔ | ✔ |
 | **Detection & Beaconing Challenge** (Networking) | | | | ✔ | | | | |
 
+**Build the SIEM** (Cybersecurity, Beta and untested) needs SIEM01, WKS01 and WATCHTOWER; DC01 and FW01 are optional.
+
 **Reading the table:** WKS01 is the VM most labs share, so it has the most careful card. The Gatehouse needs WKS01 only in its *minimal* state, so someone who has never built Active Directory can still do it.
 
 ## Can these labs run at the same time?
@@ -54,7 +56,6 @@ These names and address ranges are **held** so later labs fit without renumberin
 | Name | Intended role | Why it's reserved now |
 |---|---|---|
 | **KALI01** | Attacker workstation for controlled testing against your own lab | Offensive-practice labs will need an attacker in the lab network |
-| **SIEM01** | Central log and detection platform (the Gatehouse's `ADM01` syslog receiver is the seed) | Detection labs will consume the logs your firewall and servers already produce |
 | **TARGET01** | A deliberately vulnerable host to attack and defend | Gives attack/defend labs something safe to practice on |
 | *(Cybersecurity-phase subnets)* | Segments such as a SOC network and an attack network | Held in the `10.30.0.0/16` block |
 
