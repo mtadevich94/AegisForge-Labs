@@ -39,12 +39,12 @@ If your DC01 / WKS01 addresses are different from the table above, that's fine �
 
 ## Step 2 — Run the Watchtower setup script
 
-1. Get the lab files onto the VM. The easiest way (the VM is on a NAT Network with internet access):
+1. Get the lab files onto the VM. The easiest way (the VM is on a NAT Network with internet access) is below. Other ways, including a ZIP download, are in [Getting the Lab Files](../../Lab%20Foundations/Getting%20the%20Lab%20Files.md):
 
    ```bash
    sudo apt-get update && sudo apt-get install -y git
-   git clone https://github.com/mtadevich94/Windows-and-Linux-Labs.git
-   cd "Windows-and-Linux-Labs/labs/Wireshark Labs"
+   git clone https://github.com/mtadevich94/AegisForge-Labs.git
+   cd "AegisForge-Labs/labs/Systems Administration/Wireshark Labs"
    ```
 
 2. Review the script (always read a script before you run it with `sudo`):
@@ -63,7 +63,7 @@ If your DC01 / WKS01 addresses are different from the table above, that's fine �
 
 5. **Take a snapshot** of the VM now (`Machine → Take Snapshot`, name it `watchtower-ready`).
 
-## Step 3 — Give WKS01 a DNS name for Watchtower (on DC01 - see the [Windows Lab Domain Set Up Guide](https://github.com/mtadevich94/Windows-and-Linux-Labs/blob/main/labs/Windows%20Labs/Windows%20Domain%20Setup%20Guide.md))
+## Step 3 — Give WKS01 a DNS name for Watchtower (on DC01 - see the [Windows Lab Domain Set Up Guide](../Windows%20Labs/Windows%20Domain%20Setup%20Guide.md))
 
 So that DNS lookups show up in your captures, add a real DNS record on DC01. In an elevated PowerShell on **DC01**:
 
@@ -79,9 +79,9 @@ Resolve-DnsName watchtower.gielinor.local
 
 > Don't use the Windows `hosts` file as a shortcut. A hosts-file lookup never touches the network, so there'd be nothing to capture in Module 2.
 
-## Step 4 — Set up WKS01 (see the [Windows Lab Domain Set Up Guide](https://github.com/mtadevich94/Windows-and-Linux-Labs/blob/main/labs/Windows%20Labs/Windows%20Domain%20Setup%20Guide.md))
+## Step 4 — Set up WKS01 (see the [Windows Lab Domain Set Up Guide](../Windows%20Labs/Windows%20Domain%20Setup%20Guide.md))
 
-1. Copy the `Wireshark Labs` folder to WKS01 (clone the repo there, or download the ZIP from GitHub and extract it).
+1. Copy the `Wireshark Labs` folder to WKS01 (clone the repo there, or download the ZIP from GitHub and extract it; see [Getting the Lab Files](../../Lab%20Foundations/Getting%20the%20Lab%20Files.md)).
 2. Open **PowerShell as Administrator** in that folder and run:
 
    ```powershell

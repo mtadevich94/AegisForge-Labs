@@ -9,7 +9,7 @@ You don't have to do the roadmaps in order. You do have to have the VMs a lab ne
 ## How to jump in anywhere (the 5-step routine)
 
 1. **Set up the host once.** Read **VirtualBox and GielinorNAT.md** (install VirtualBox, create the shared `GielinorNAT` network). Skip anything you've already done.
-2. **Open the lab you want** and read its **Requires** block at the top of its README. It lists the VMs and the state each must be in.
+2. **Open the lab you want** and read its **Requires** block at the top of its README. It lists the VMs and the state each must be in. If the lab has scripts, see **Getting the Lab Files.md** for how to get them onto a VM.
 3. **Look each VM up in `VM Cards/`.** Every card has: how to build it, the address it uses, the "ready when" state, and a one-line check that proves it.
 4. **Build only what's missing.** Run each check on the VMs you already have. If a check passes, you're done with that VM.
 5. **Snapshot before you start**, using the naming convention below, so you can always roll back.
@@ -22,6 +22,7 @@ When you finish a lab, its **Leaves behind** block tells you what state your VMs
 
 | File | What it is |
 |---|---|
+| **Getting the Lab Files.md** | How to get the scripts, pcaps and guides from GitHub onto a VM: clone, ZIP, or one file at a time, plus how to verify them |
 | **Hardware and Resource Guide.md** | What your computer needs, which computers won't work, and what each lab needs. Includes the labs that need no VMs |
 | **VirtualBox and GielinorNAT.md** | One-time host setup: VirtualBox, the shared networks, snapshots, start/stop order, RAM budgets |
 | **Lab Fleet Catalog.md** | Every VM in one table, which labs use it, and a lab-by-VM requirements matrix |

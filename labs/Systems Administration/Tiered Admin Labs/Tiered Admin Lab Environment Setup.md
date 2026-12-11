@@ -46,7 +46,7 @@ You want `DNSRoot = gielinor.local` and `WKS01` in the computer list. Note DC01'
 
 ## Step 3 — Give SRV01 and WKS01 stable addresses, and join SRV01
 
-Copy the lab folder to SRV01 and WKS01 (clone the repo, or download the ZIP).
+Copy the lab folder to SRV01 and WKS01. The steps for cloning the repo or downloading the ZIP are in [Getting the Lab Files](../../Lab%20Foundations/Getting%20the%20Lab%20Files.md).
 
 On **SRV01** (elevated PowerShell, from the lab folder):
 

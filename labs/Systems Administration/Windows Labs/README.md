@@ -8,6 +8,7 @@ Part of **Project AegisForge** → **Student path** → *Phase 1*.
 > **Leaves behind:** the `gielinor.local` domain, plus on WKS01 the lab's local characters, puzzle files under `C:\GielinorArchive`, a shared folder and process-creation auditing. Take `windows-start` after the setup script finishes.
 > **Reset:** restore WKS01 to `windows-start` to redo any module. The lab only changes WKS01, so DC01 and the domain stay as they are.
 > **Don't have the VMs yet?** Follow the Files list below in order, or see [Lab Foundations](../../Lab%20Foundations/README.md).
+> **Need the lab files on the VM?** See [Getting the Lab Files](../../Lab%20Foundations/Getting%20the%20Lab%20Files.md).
 
 ## What you'll learn
 

@@ -16,7 +16,7 @@ The rules in this lab were tested with **Suricata 7.0.3** and **tshark 4.2** on 
 
 ## 2. Get the files
 
-Copy this folder to the machine (or clone the labs repo). You need `pcap/07-hunt.pcap`, `Tools/`, and the two Packet Watch captures `05-scan.pcap` and `06-incident.pcap` from `labs/Systems Administration/Wireshark Labs/pcap/`.
+Get the lab files onto the machine (the easiest way is to clone the repo; see [Getting the Lab Files](../../Lab%20Foundations/Getting%20the%20Lab%20Files.md)). If you copy only this folder, you also need the two Packet Watch captures from the other lab. You need `pcap/07-hunt.pcap`, `Tools/`, and the two Packet Watch captures `05-scan.pcap` and `06-incident.pcap` from `labs/Systems Administration/Wireshark Labs/pcap/`.
 
 Verify the hunt capture against the checksums in this folder:
 
