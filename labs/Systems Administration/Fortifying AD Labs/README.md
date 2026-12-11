@@ -13,6 +13,8 @@ Part of **Project AegisForge** → **Systems Administrator path** → *Phase 1* 
 > **Requires:** [DC01](../../Lab%20Foundations/VM%20Cards/DC01.md), [SRV01](../../Lab%20Foundations/VM%20Cards/SRV01.md) and [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md), domain-joined, with the **[Tiered Admin lab](../Tiered%20Admin%20Labs/README.md)** completed (at least through Module 6, snapshot `m6-hardened` or later). Plus [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md), which plays the **"legacy device"** in this lab. Setup: [Lab Foundations](../../Lab%20Foundations/README.md).
 > **Leaves behind:** a fortified `gielinor.local` domain, a set of documented exceptions (the **Legacy Register**), and a before/after report. Take `fortify-start` before Module 1.
 > **Reset:** restore DC01, SRV01, WKS01 and WATCHTOWER to `fortify-start`.
+> **Your computer:** About 10 GB of VM RAM across DC01, SRV01, WKS01 and WATCHTOWER, so 16 GB of RAM in your computer; it reuses the Tiered Admin VMs. See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md).
+> **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
 > **Skipped Tiered Admin?** You can still run this on a plain domain. Wherever the guide names a tier account (`t1-zelda`, `t2-navi`), use any ordinary domain user and your own admin account.
 
 ## What you'll learn
@@ -57,3 +59,9 @@ About **8–10 hours**. Budget about 10 GB of RAM for DC01 (2 GB), SRV01 (2 GB),
 - **Credential Guard** is a strong protection against credential theft, but it needs virtualization-based security that VirtualBox guests generally can't provide, so it's a mention here, not an exercise.
 
 *An isolated-lab warning:* some steps deliberately re-create insecure legacy settings (such as SMBv1) so you can watch them fail safely. Never do these on a real network.
+
+## Status and reporting problems
+
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+
+**Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BFortifying%20AD%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

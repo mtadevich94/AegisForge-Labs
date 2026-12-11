@@ -23,6 +23,7 @@ When you finish a lab, its **Leaves behind** block tells you what state your VMs
 | File | What it is |
 |---|---|
 | **Getting the Lab Files.md** | How to get the scripts, pcaps and guides from GitHub onto a VM: clone, ZIP, or one file at a time, plus how to verify them |
+| **Lab Status and Reporting Problems.md** | Which labs are Tested or Beta, what has been checked so far, and how to report a problem on GitHub |
 | **Hardware and Resource Guide.md** | What your computer needs, which computers won't work, and what each lab needs. Includes the labs that need no VMs |
 | **VirtualBox and GielinorNAT.md** | One-time host setup: VirtualBox, the shared networks, snapshots, start/stop order, RAM budgets |
 | **Lab Fleet Catalog.md** | Every VM in one table, which labs use it, and a lab-by-VM requirements matrix |

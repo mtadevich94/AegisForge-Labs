@@ -5,6 +5,7 @@ Learn to read network traffic the way a defender does. Eight story-driven module
 > **Requires:** *Pcap-only route:* nothing but Wireshark and the `pcap/` folder. *Full lab:* [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md) in its minimal state and [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md) (built in this lab); DC01 is optional. Not sure your computer can run them? See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md).
 > **Leaves behind:** *Pcap-only:* your notes and an incident report. *Full lab:* WATCHTOWER built and snapshotted `watchtower-ready`, WKS01 with Wireshark and `C:\GielinorWatch` snapshotted `packet-watch-ready`, plus your notes and report.
 > **Reset:** *Full lab:* restore WATCHTOWER to `watchtower-ready` and WKS01 to `packet-watch-ready`. Pcap-only: nothing to reset.
+> **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
 
 ## What you'll learn
 
@@ -59,6 +60,8 @@ About 4–6 hours across 8 modules. Free: Wireshark, VirtualBox, Ubuntu Server, 
 
 Current: **v1.0.0**. Scripts and pcaps move together — if you pull updates, re-download both.
 
-## Feedback
+## Status and reporting problems
 
-Found a typo, a broken step, or a better way to explain something? Open an issue on the repo. Part of the point of this project is that it gets better with every learner who finds a rough edge.
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+
+**Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BPacket%20Watch%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

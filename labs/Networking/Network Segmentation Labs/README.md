@@ -7,6 +7,7 @@ Part of **Project AegisForge** → **Network Engineer path** → *Phase 1: Secur
 > **Requires:** [FW01](../../Lab%20Foundations/VM%20Cards/FW01.md), [WEB01](../../Lab%20Foundations/VM%20Cards/WEB01.md) and [ADM01](../../Lab%20Foundations/VM%20Cards/ADM01.md) (built in this lab); [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md) in its **minimal** state (a linked clone is recommended); [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md); the shared `GielinorNAT` network ([setup](../../Lab%20Foundations/VirtualBox%20and%20GielinorNAT.md)). **DC01 and SRV01 are not needed.**
 > **Leaves behind:** WKS01 on `realm-garrison` using DHCP from FW01, a firewall with a complete four-zone policy, `00-flat-baseline` snapshots on every VM. Cleaning-up steps at the end of the Guide return WKS01 to the flat realm.
 > **Reset:** restore every VM to `00-flat-baseline`.
+> **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
 > **Never done the earlier labs?** Start at [Lab Foundations](../../Lab%20Foundations/README.md).
 
 > **Written for network engineers who have never touched these tools.** You already understand subnets, routing, and ACLs. This lab does *not* assume you know OPNsense, VirtualBox internal networks, Ubuntu, nginx, or Windows PowerShell. Every click is described, every term is explained the first time it appears, and there is a primer for the concepts behind them.
@@ -112,6 +113,8 @@ OPNsense is mid-way through moving its configuration screens to a new framework,
 
 Current: **v1.0.0**. Scripts, guides, and answer key move together.
 
-## Feedback
+## Status and reporting problems
 
-Found a rough edge or a better way to explain a step? Open an issue on the repo.
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+
+**Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BGatehouse%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

@@ -13,6 +13,8 @@ Part of **Project AegisForge** → **Student path** → *Phase 2: Level Up* → 
 > **Requires:** [Linux lab VM](../../Lab%20Foundations/VM%20Cards/Linux%20lab%20VM.md) (AlmaLinux, with the Linux Administration lab's setup script already run); [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md) (from the Windows Labs). Optional but recommended: [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md) (from Packet Watch) and [DC01](../../Lab%20Foundations/VM%20Cards/DC01.md). Setup: [Lab Foundations](../../Lab%20Foundations/README.md).
 > **Leaves behind:** hardened lab VMs that are *still usable*, plus a written report. Some earlier labs deliberately rely on weak settings, so finish those first (see "Order of operations" below).
 > **Reset:** restore each VM to `hardening-start`.
+> **Your computer:** One or two of the lab VMs at a time (the Linux lab VM, WATCHTOWER or WKS01); Layers B and C need no extra VMs. See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md).
+> **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
 
 ## Before you start
 
@@ -70,3 +72,9 @@ Most people have the best results by starting with **accounts and access** (who 
 ---
 
 *A note on safety:* everything in this challenge applies to machines **you own**. Only scan and test your own lab and your own network.
+
+## Status and reporting problems
+
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+
+**Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BHardening%20Challenge%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

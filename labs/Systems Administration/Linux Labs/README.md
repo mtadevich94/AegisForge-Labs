@@ -7,6 +7,7 @@ Part of **Project AegisForge** → **Student path** → *Phase 1*.
 > **Requires:** the [Linux lab VM](../../Lab%20Foundations/VM%20Cards/Linux%20lab%20VM.md) (AlmaLinux 10, minimal install). It is a standalone VM on VirtualBox's default NAT with an SSH port-forward, so it does **not** need `GielinorNAT` or any other lab VM. Setup: [Lab Foundations](../../Lab%20Foundations/README.md).
 > **Leaves behind:** a Linux VM with the lab's characters (users and groups), puzzle files, a loopback NFS export and a baseline firewall rule. Root SSH login is turned **off**, and you work as `student` from then on. Take `linux-start` after the setup script finishes.
 > **Reset:** restore the VM to `linux-start` to redo any module. To start completely over, restore `post-install-clean` and run the setup script again.
+> **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
 > **Don't have the VM yet?** Start with the [AlmaLinux VirtualBox Setup Guide](AlmaLinux%20VirtualBox%20Setup%20Guide.md).
 
 ## What you'll learn
@@ -58,6 +59,8 @@ Free: VirtualBox and AlmaLinux.
 - **[Hardening Challenge](../Hardening%20Challenge/README.md)** — defend this VM, then your home network.
 - **[Windows Labs](../Windows%20Labs/README.md)** — the same skills on Windows, with CMD and PowerShell side by side.
 
-## Feedback
+## Status and reporting problems
 
-Found a typo, a broken command, or a better way to explain a step? Open an issue on the repo.
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+
+**Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BLinux%20Administration%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

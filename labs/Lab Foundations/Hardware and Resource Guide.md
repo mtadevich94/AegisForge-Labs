@@ -42,10 +42,12 @@ RAM is for the VMs **running at the same time**. Add 4 GB for your own computer 
 | **Packet Watch, pcap-only route** | None | none | any computer that runs Wireshark | under 1 GB |
 | **Firewall Rule-Base Audit** | None | none | any computer | under 1 GB |
 | **Linux Administration** | Linux lab VM | 2 GB | 8 GB | 20 GB |
+| **Hardening Challenge** | One or two of: Linux lab VM, WATCHTOWER, WKS01 | 2 to 4 GB each | 8 to 12 GB | reuse the VMs you have |
 | **Windows Administration** | DC01 + WKS01 | 6–8 GB | 12 GB | 120 GB |
 | **Packet Watch, full lab** | WKS01 + WATCHTOWER (+ DC01) | 6–8 GB | 12 GB | 80–140 GB |
 | **Detection & Beaconing Challenge** | One Ubuntu machine (WATCHTOWER) | 2 GB | 8 GB | 20 GB |
 | **Tiered Admin** | DC01 + SRV01 + WKS01 | about 8 GB | 12–16 GB | about 170 GB |
+| **Fortifying AD** | DC01 + SRV01 + WKS01 + WATCHTOWER | about 10 GB | 16 GB | about 190 GB (reuses Tiered Admin's VMs, plus WATCHTOWER) |
 | **The Gatehouse** | FW01 + WEB01 + ADM01 + WKS01 + WATCHTOWER | about 10 GB | 16 GB | about 110 GB |
 | **OPNsense Benchmark Challenge** | The Gatehouse's five VMs | about 10 GB | 16 GB | about 110 GB (reuse the Gatehouse) |
 | **Vulnerability Management** | VULN01 + two or three targets | 8–10 GB | 16 GB (scan in rounds) | 100+ GB |

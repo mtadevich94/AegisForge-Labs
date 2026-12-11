@@ -7,6 +7,8 @@ Part of **Project AegisForge** → **Sysadmin path** → security hardening for 
 > **Requires:** [DC01](../../Lab%20Foundations/VM%20Cards/DC01.md) and [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md) in their **domain-joined** state (`domain-joined-clean`); [SRV01](../../Lab%20Foundations/VM%20Cards/SRV01.md) (built in this lab); the shared `GielinorNAT` network ([setup](../../Lab%20Foundations/VirtualBox%20and%20GielinorNAT.md)).
 > **Leaves behind:** a tiered `gielinor.local` domain (OUs, tier groups, admin accounts, logon-restriction GPOs). Take `tiered-start` before Module 1 so you can redo the lab.
 > **Reset:** restore DC01, WKS01 and SRV01 to `tiered-start`.
+> **Your computer:** About 8 GB of VM RAM across DC01, SRV01 and WKS01, so 12 to 16 GB of RAM in your computer and about 170 GB of disk. See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md).
+> **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
 > **Don't have the domain yet?** See [Lab Foundations](../../Lab%20Foundations/README.md) and the Windows Labs.
 
 ## What you'll learn
@@ -63,6 +65,8 @@ Once your domain is tiered, continue with **[Fortifying AD](../Fortifying%20AD%2
 
 Current: **v1.0.0**. Scripts, guide and answer key move together.
 
-## Feedback
+## Status and reporting problems
 
-Found a rough edge or a better way to explain a step? Open an issue on the repo.
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+
+**Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BTiered%20Admin%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

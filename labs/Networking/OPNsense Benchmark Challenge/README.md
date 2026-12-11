@@ -15,6 +15,8 @@ Part of **Project AegisForge** → **Network Engineer path** → *Phase 1: Secur
 > **Requires:** [FW01](../../Lab%20Foundations/VM%20Cards/FW01.md) with the **completed Gatehouse policy** (all eight modules of the [Gatehouse lab](../Network%20Segmentation%20Labs/README.md)), plus [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md) (minimal, on `realm-garrison`), [WEB01](../../Lab%20Foundations/VM%20Cards/WEB01.md) and [ADM01](../../Lab%20Foundations/VM%20Cards/ADM01.md) so you can prove the Realm still works afterwards. A free CIS account to download the benchmark PDF.
 > **Leaves behind:** a hardened FW01 configuration, a scored worksheet, a written report with a reason for every change. Nothing is installed outside the lab.
 > **Reset:** restore every VM to `benchmark-start` (you create this snapshot in step 0). **Note:** the Gatehouse's own reset is `00-flat-baseline`, which is *before* the policy was built. Don't use it here.
+> **Your computer:** The five Gatehouse VMs at once, about 10 GB of VM RAM, so 16 GB of RAM in your computer and about 110 GB of disk (reuse your Gatehouse VMs). See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md).
+> **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
 
 ## The benchmark
 
@@ -127,3 +129,9 @@ Put the report in your **Public Learning Log** repo. Redact secrets, internal ho
 ---
 
 *A note on safety:* hardening can lock you out of your own firewall. Keep snapshots, keep console access, and never apply a change you can't explain.
+
+## Status and reporting problems
+
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+
+**Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BOPNsense%20Benchmark%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

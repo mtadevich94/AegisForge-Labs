@@ -15,6 +15,8 @@ Part of **Project AegisForge** → **Network Engineer path** → *Phase 1: Secur
 > **Requires:** no VMs. A text editor and the files in this folder. *Optional:* any Linux machine with `nftables` installed (for example [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md)) to syntax-check your clean-up. *Recommended first:* the [Gatehouse lab](../Network%20Segmentation%20Labs/README.md), so the zones and addresses are familiar.
 > **Leaves behind:** a written audit report and a cleaned ruleset. Nothing is installed or changed on any VM.
 > **Reset:** download `gatekeeper-ledger.nft` again.
+> **Your computer:** Any computer with a text editor. No VMs are needed. See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md).
+> **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
 
 ## New to rule-base audits?
 
@@ -107,3 +109,9 @@ Current: **v1.0.0**.
 ---
 
 *A note on safety:* this is a read-and-reason challenge. Audit rulesets you own or have written permission to review. Never test firewall changes on a machine you are connected to over the network without an out-of-band way back in.
+
+## Status and reporting problems
+
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+
+**Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BFirewall%20Audit%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

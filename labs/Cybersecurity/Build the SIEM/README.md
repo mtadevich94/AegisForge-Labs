@@ -4,11 +4,11 @@ Every wall, door and keep you have built writes down what happens to it. Right n
 
 Part of **Project AegisForge** → **Cybersecurity path** → *Phase 1: Detect* → the **Build the SIEM** project.
 
-> **Status: Beta, untested.** This lab has not yet been run end to end on real VMs. Menu names and output may differ. Please [report a problem](https://github.com/mtadevich94/AegisForge-Labs/issues).
-
 > **Requires:** [SIEM01](../../Lab%20Foundations/VM%20Cards/SIEM01.md) (built here); [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md); [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md). Optional: [DC01](../../Lab%20Foundations/VM%20Cards/DC01.md), and [FW01](../../Lab%20Foundations/VM%20Cards/FW01.md) for Module 4. Setup: [Lab Foundations](../../Lab%20Foundations/README.md).
 > **Leaves behind:** a SIEM with agents reporting, used by the later Cybersecurity labs.
 > **Reset:** restore each VM to `siem-start`.
+> **Your computer:** Plan on 24 to 32 GB of RAM in your computer to run everything at once, or 16 GB with SIEM01 and one other VM at a time, and about 140 GB of disk. The table below has the detail. See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md).
+> **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
 
 **Time:** 4 to 6 hours (estimate). **Difficulty:** Intermediate.
 
@@ -48,3 +48,9 @@ Put your register in your **Public Learning Log** repo. Never include passwords 
 ## Safety
 
 Lab machines only. Keep every VM on `GielinorNAT`, never bridged. Do not point real devices at this SIEM.
+
+## Status and reporting problems
+
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+
+**Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BBuild%20the%20SIEM%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

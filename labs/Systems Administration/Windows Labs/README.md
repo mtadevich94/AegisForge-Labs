@@ -7,6 +7,7 @@ Part of **Project AegisForge** → **Student path** → *Phase 1*.
 > **Requires:** [DC01](../../Lab%20Foundations/VM%20Cards/DC01.md) (Windows Server 2022) and [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md) (Windows 11 Enterprise) in their **domain-joined** state (`domain-joined-clean`), on the shared `GielinorNAT` network ([setup](../../Lab%20Foundations/VirtualBox%20and%20GielinorNAT.md)). The two build guides below create both.
 > **Leaves behind:** the `gielinor.local` domain, plus on WKS01 the lab's local characters, puzzle files under `C:\GielinorArchive`, a shared folder and process-creation auditing. Take `windows-start` after the setup script finishes.
 > **Reset:** restore WKS01 to `windows-start` to redo any module. The lab only changes WKS01, so DC01 and the domain stay as they are.
+> **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
 > **Don't have the VMs yet?** Follow the Files list below in order, or see [Lab Foundations](../../Lab%20Foundations/README.md).
 > **Need the lab files on the VM?** See [Getting the Lab Files](../../Lab%20Foundations/Getting%20the%20Lab%20Files.md).
 
@@ -66,3 +67,9 @@ Free: VirtualBox and the Windows Server and Windows 11 evaluation ISOs (180- and
 ## Feedback
 
 Found a typo, a broken command, or a better way to explain a step? Open an issue on the repo.
+
+## Status and reporting problems
+
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+
+**Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BWindows%20Administration%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**
