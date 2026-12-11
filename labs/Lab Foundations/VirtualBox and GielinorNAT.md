@@ -6,6 +6,8 @@ One-time host setup shared by every lab. If you've already done it for an earlie
 
 ## 1. What you need
 
+> Not sure your computer is up to it? The **[Hardware and Resource Guide](Hardware%20and%20Resource%20Guide.md)** says what each lab needs, which computers won't work (for example Apple Silicon Macs), and which labs need no VMs at all.
+
 | Item | Notes |
 |---|---|
 | A computer with **virtualization enabled** in BIOS/UEFI | Intel VT-x or AMD-V. If VirtualBox says "VT-x is disabled", enable it in firmware settings |

@@ -1,4 +1,4 @@
-# tools/
+# Tools/
 
 Maintainer scripts — **students don't need these**.
 
@@ -6,11 +6,11 @@ Maintainer scripts — **students don't need these**.
 
 ```bash
 pip install scapy
-python3 make_pcaps.py ../pcaps
+python3 make_pcaps.py ../pcap
 ```
 
 If you change the story (usernames, passwords, ports), regenerate the pcaps **and** update the Answer Key and the setup scripts so they stay in sync. Then regenerate `SHA256SUMS`:
 
 ```bash
-cd .. && sha256sum pcaps/*.pcap *.sh *.ps1 > SHA256SUMS
+cd .. && sha256sum pcap/*.pcap *.sh *.ps1 > SHA256SUMS
 ```

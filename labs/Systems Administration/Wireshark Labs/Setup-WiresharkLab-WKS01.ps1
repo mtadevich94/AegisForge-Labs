@@ -8,7 +8,7 @@
     2. Creates C:\GielinorWatch\ and copies the lab's pcaps + traffic generator there.
     3. Checks that WKS01 can reach the Watchtower server (10.10.10.30) and resolve its DNS name.
 
-  Place this script in the same folder as 'Invoke-GarrisonTraffic.ps1' and the 'pcaps' folder
+  Place this script in the same folder as 'Invoke-GarrisonTraffic.ps1' and the 'pcap' folder
   (i.e. run it from the unzipped 'Wireshark Labs' folder).
 
   !! Isolated lab VM only. !!
@@ -72,8 +72,10 @@ $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 New-Item -ItemType Directory -Force -Path "$LabRoot\pcaps", "$LabRoot\captures" | Out-Null
 
 $copied = 0
-if (Test-Path "$here\pcaps") {
-    Get-ChildItem "$here\pcaps" -Filter *.pcap | ForEach-Object {
+# The repo folder is 'pcap'. An older layout called it 'pcaps', so accept either.
+$pcapSrc = @("$here\pcap", "$here\pcaps") | Where-Object { Test-Path $_ } | Select-Object -First 1
+if ($pcapSrc) {
+    Get-ChildItem $pcapSrc -Filter *.pcap | ForEach-Object {
         Copy-Item $_.FullName "$LabRoot\pcaps\" -Force; $copied++
     }
 }
@@ -84,7 +86,7 @@ if (Test-Path "$here\Invoke-GarrisonTraffic.ps1") {
     Warn 'Invoke-GarrisonTraffic.ps1 not found next to this script -- copy it into the lab folder manually.'
 }
 if ($copied -gt 0) { Good "Copied $copied pcap file(s) to $LabRoot\pcaps" }
-else { Warn "No pcaps found in '$here\pcaps' -- download the 'pcaps' folder from the repo and re-run." }
+else { Warn "No pcaps found next to this script (looked for a 'pcap' folder in '$here') -- download the 'pcap' folder from the repo and re-run." }
 
 # --- 3. connectivity ----------------------------------------------------------------
 Say 'Step 3/3: can WKS01 see Watchtower?'

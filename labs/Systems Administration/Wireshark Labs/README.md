@@ -2,6 +2,10 @@
 
 Learn to read network traffic the way a defender does. Eight story-driven modules take you from "what is a packet?" to writing a full incident report from a capture — using free tools, in a lab you can run on your own laptop.
 
+> **Requires:** *Pcap-only route:* nothing but Wireshark and the `pcap/` folder. *Full lab:* [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md) in its minimal state and [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md) (built in this lab); DC01 is optional. Not sure your computer can run them? See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md).
+> **Leaves behind:** *Pcap-only:* your notes and an incident report. *Full lab:* WATCHTOWER built and snapshotted `watchtower-ready`, WKS01 with Wireshark and `C:\GielinorWatch` snapshotted `packet-watch-ready`, plus your notes and report.
+> **Reset:** *Full lab:* restore WATCHTOWER to `watchtower-ready` and WKS01 to `packet-watch-ready`. Pcap-only: nothing to reset.
+
 ## What you'll learn
 
 1. Capture live traffic and navigate Wireshark
@@ -17,8 +21,10 @@ Learn to read network traffic the way a defender does. Eight story-driven module
 
 | Track | You need | Covers |
 |---|---|---|
-| **Pcap-only** (easiest) | Wireshark on any computer + the `pcaps/` folder | Modules 2–8 |
-| **Full lab** | Two or three VirtualBox VMs: Ubuntu server + Windows 11 (+ optional DC01) | Everything, including capturing your own traffic |
+| **Pcap-only** (no VMs, easiest) | Wireshark on any computer + the `pcap/` folder | **All eight modules.** Skip only the steps marked 🧪 *Full lab only*. Module 1 uses `01-warmup.pcap` instead of your own capture |
+| **Full lab** | Two or three VirtualBox VMs: Ubuntu server + Windows 11 (+ optional DC01). See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md) | Everything, including the 🧪 steps that capture your own traffic |
+
+**On the pcap-only track you don't build anything.** Install Wireshark, download the `pcap/` folder, and open the Lab Guide at **"Choose your route"**. It lists what to skip in each module. The answers are the same on both tracks.
 
 > Prerequisites: basic command-line comfort (see the Phase 1 labs). If you've done the **Windows Labs** you already have most of the VMs.
 
@@ -27,14 +33,14 @@ Learn to read network traffic the way a defender does. Eight story-driven module
 | File | What it is |
 |---|---|
 | **Wireshark Lab Environment Setup.md** | Build the VMs, run the setup scripts, verify (start here for the full lab) |
-| **Wireshark Lab Guide.md** | The lab itself — eight modules (start here for the pcap-only track) |
-| **Wireshark Lab Answer Key.md** | Check your work *after* you've tried |
+| **Wireshark Lab Guide.md** | The lab itself, eight modules. **Start here for the pcap-only track**, at "Choose your route" |
+| **Wireshark Lab Answer Key.md** | Check your work *after* you've tried. Every answer was verified against the pcaps |
 | **Wireshark Cheat Sheet.md** | Filters, menu paths, file signatures and OS-fingerprinting tables. Keep it open while you work |
 | `setup-watchtower-server.sh` | Ubuntu: installs the intentionally-insecure Watchtower (web portal, FTP, HTTPS) |
 | `Setup-WiresharkLab-WKS01.ps1` | Windows 11: installs Wireshark, sets up `C:\GielinorWatch`, tests connectivity |
 | `Invoke-GarrisonTraffic.ps1` | Windows 11: generates live traffic for you to capture |
-| `pcaps/` | Six pre-built capture files used in Modules 2–8 |
-| `tools/` | Maintainer scripts that regenerate the pcaps |
+| `pcap/` | Six pre-built capture files used in the modules (the setup script copies them to `C:\GielinorWatch\pcaps\` on WKS01) |
+| `Tools/` | Maintainer scripts that regenerate the pcaps |
 | `SHA256SUMS` | Checksums so you can verify downloads weren't altered |
 
 ## Safety — please read

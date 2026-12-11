@@ -22,6 +22,7 @@ When you finish a lab, its **Leaves behind** block tells you what state your VMs
 
 | File | What it is |
 |---|---|
+| **Hardware and Resource Guide.md** | What your computer needs, which computers won't work, and what each lab needs. Includes the labs that need no VMs |
 | **VirtualBox and GielinorNAT.md** | One-time host setup: VirtualBox, the shared networks, snapshots, start/stop order, RAM budgets |
 | **Lab Fleet Catalog.md** | Every VM in one table, which labs use it, and a lab-by-VM requirements matrix |
 | **Address Registry.md** | Every network and IP address, plus the ranges reserved for future labs — so labs never collide |

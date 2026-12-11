@@ -22,12 +22,45 @@ By the end of this lab you will be able to read a packet capture the way a defen
 You need:
 
 - Wireshark (installed by the setup script — see **Wireshark Lab Environment Setup.md**)
-- The six pcaps in `C:\GielinorWatch\pcaps\` (or the `pcaps` folder from the repo)
-- *Optional:* the two live VMs (`WATCHTOWER` + `WKS01`) for the "capture it yourself" steps
+- The six pcaps: in `C:\GielinorWatch\pcaps\` if you built the full lab, or in the repo's `pcap` folder if you are doing the pcap-only route
+- *Optional:* the two live VMs (`WATCHTOWER` + `WKS01`) for the steps marked 🧪
 
-**How to work:** open the pcap named in each module, answer the questions in a notes file (use a text file or a markdown file in your Public Learning Log repo), and only then check the **Answer Key**. If you get stuck, the hints at the bottom of each module are there to be used — nobody is grading you.
+**How to work:** open the pcap named in each module, answer the questions in a notes file (use a text file or a markdown file in your Public Learning Log repo), and only then check the **[Answer Key](Wireshark%20Lab%20Answer%20Key.md)**. If you get stuck, the hints at the bottom of each module are there to be used — nobody is grading you.
 
 > **Rule of the Watch:** Find the evidence before you explain it. Every answer should point at a specific packet or field.
+
+### Choose your route
+
+There are two ways through this lab. **Both do all eight modules and give the same answers.** They differ only in whether you also build the VMs and capture your own traffic.
+
+| | **Pcap-only route** | **Full-lab route** |
+|---|---|---|
+| **What you need** | Wireshark on any computer and the six pcap files | Wireshark on WKS01, the WATCHTOWER server, and the pcaps (the setup scripts put them in place). See the [Environment Setup](Wireshark%20Lab%20Environment%20Setup.md) and the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md) |
+| **Time to get ready** | About 10 minutes | 1–2 hours |
+| **You skip** | Every step marked **🧪 Full lab only** | Nothing |
+| **You gain** | The whole analysis skill, on any machine | Plus practice capturing your own traffic |
+
+**Pcap-only setup (about 10 minutes):**
+
+1. **Install Wireshark** from <https://www.wireshark.org/download.html>. The defaults are fine. (Npcap is only needed for *live* capture, so you can untick it.)
+2. **Get the pcaps.** On the GitHub repo page choose **Code → Download ZIP** and extract it. The six files are in `labs/Systems Administration/Wireshark Labs/pcap/`. Or open each file on GitHub and use **Download raw file**.
+3. *(Optional)* **Check they weren't altered.** On Windows: `Get-FileHash 01-warmup.pcap`. Compare the result to the matching line in `SHA256SUMS`.
+4. **Open one in Wireshark** with `File → Open` to confirm it works.
+
+**What to skip, module by module:**
+
+| Module | Pcap you use | On the pcap-only route |
+|---|---|---|
+| 1. The Wire Is Talking | `01-warmup.pcap` | Skip the **Steps** (they capture live traffic). Open `01-warmup.pcap` and answer the Questions from it |
+| 2. Ask the Directory | `01-warmup.pcap` | Do it all |
+| 3. Handshakes and Conversations | `02-http-login.pcap` | Do it all |
+| 4. The Postcard | `02-http-login.pcap` | Do it all. Skip the 🧪 live version |
+| 5. The Vaultkeeper's Ledger | `03-ftp-session.pcap` | Do it all. Skip the 🧪 live version |
+| 6. The Sealed Letter | `04-tls-contrast.pcap` | Do it all. Question 6 says how to answer without the VMs |
+| 7. Footsteps at the Gate | `05-scan.pcap` | Do it all. Skip the 🧪 live stretch |
+| 8. The Night of the Stranger | `06-incident.pcap` | Do it all. In the `tshark` stretch goal, change the file path to where you saved the pcap |
+
+> **Look for the 🧪.** Anything marked **🧪 Full lab only** needs the VMs. Everything else works with just the pcap files.
 
 ### Wireshark cheat sheet (keep this open)
 
@@ -75,7 +108,9 @@ tcp.flags.syn == 1 && tcp.flags.ack == 0     a connection attempt (SYN)
 
 **Mission:** Capture live traffic and learn the three panes of Wireshark.
 
-### Steps
+### 🧪 Steps (full lab only)
+
+*Pcap-only route: skip these steps. Open `01-warmup.pcap` and go to the Questions.*
 
 1. On WKS01, open Wireshark. On the welcome screen, find the Ethernet interface whose sparkline is moving and **double-click it** to start capturing.
 2. In an elevated or normal PowerShell:
@@ -95,7 +130,7 @@ tcp.flags.syn == 1 && tcp.flags.ack == 0     a connection attempt (SYN)
 3. Open `Statistics → Protocol Hierarchy`. List every protocol you captured. Which one has the most packets?
 4. Which protocols in your list did you *expect* given the commands the script ran — and which surprised you?
 
-*Pcap-only track:* answer 1–4 using `01-warmup.pcap` instead.
+*Pcap-only route:* answer 1–4 using `01-warmup.pcap` instead of your own capture.
 
 <details><summary>Hint</summary>
 The top pane is the packet list; click one packet and the other two panes fill in. If your capture is huge, the interface was probably noisy — apply the display filter <code>ip.addr == 10.10.10.30</code>.
@@ -154,7 +189,7 @@ For Q7 think about what a person does between loading a login page and pressing 
 
 **Mission:** Prove, with evidence, why plain HTTP logins are dangerous.
 
-*Live version (optional):* start a capture on WKS01, run `.\Invoke-GarrisonTraffic.ps1 -Module WebLogin`, stop, and repeat the questions on your own capture.
+🧪 **Full lab only (skip on the pcap-only route):** start a capture on WKS01, run `.\Invoke-GarrisonTraffic.ps1 -Module WebLogin`, stop, and repeat the questions on your own capture.
 
 ### Questions
 
@@ -179,7 +214,7 @@ Form data is URL-encoded, so special characters appear as <code>%21</code> and s
 
 **Mission:** FTP is older than most students. Find out why defenders hate it.
 
-*Live version (optional):* capture while running `.\Invoke-GarrisonTraffic.ps1 -Module Ftp`.
+🧪 **Full lab only (skip on the pcap-only route):** capture while running `.\Invoke-GarrisonTraffic.ps1 -Module Ftp`.
 
 ### Questions
 
@@ -204,7 +239,7 @@ Data connections only exist <i>during</i> a file transfer, so they'll be short. 
 
 **Mission:** See what encryption hides — and what it doesn't.
 
-*Live version (optional):* capture while running `.\Invoke-GarrisonTraffic.ps1 -Module Tls`.
+🧪 **Full lab only (skip on the pcap-only route):** capture while running `.\Invoke-GarrisonTraffic.ps1 -Module Tls`.
 
 This capture contains the **same login** as Module 4, but over HTTPS (port 443).
 
@@ -230,7 +265,7 @@ TLS 1.3 encrypts almost the entire handshake after the Server Hello — that is 
 
 **Mission:** Someone is knocking on every door. Prove it, find out who, and learn what they found.
 
-*Live stretch (optional):* from WKS01 run `.\Invoke-GarrisonTraffic.ps1 -Module Sweep` while capturing, then compare your capture to the pcap. A full-connect sweep looks different from a stealth SYN scan — can you say how?
+🧪 **Full lab only (skip on the pcap-only route):** from WKS01 run `.\Invoke-GarrisonTraffic.ps1 -Module Sweep` while capturing, then compare your capture to the pcap. A full-connect sweep looks different from a stealth SYN scan — can you say how?
 
 ### Questions
 
@@ -306,7 +341,7 @@ At least three concrete fixes, in priority order.
 
 - Use `File → Export Objects` or *Follow Stream* to save the stolen file and open it in a spreadsheet.
 - Build a **colouring rule** (`View → Coloring Rules`) that highlights failed logins in red and the successful login in green.
-- Write a one-line `tshark` command that prints the timestamp and subdomain of every DNS beacon:
+- Write a one-line `tshark` command that prints the timestamp and subdomain of every DNS beacon (on the pcap-only route, change the path to wherever you saved `06-incident.pcap`):
 
   ```powershell
   & "C:\Program Files\Wireshark\tshark.exe" -r C:\GielinorWatch\pcaps\06-incident.pcap -Y "dns.qry.type == 16 && dns.flags.response == 0" -T fields -e frame.time_relative -e dns.qry.name

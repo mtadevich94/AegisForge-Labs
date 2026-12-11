@@ -8,7 +8,7 @@ You need two virtual machines on the same virtual network:
 | **WKS01** | Your analyst workstation (runs Wireshark) | Windows 11 Enterprise (the VM from the Windows Garrison lab) | `10.10.10.20` |
 | **DC01** *(optional but recommended)* | DNS server so name lookups appear on the wire | Windows Server 2022 | `10.10.10.10` |
 
-> **No time or RAM for three VMs?** You can still do almost the whole lab with **just the pcap files** — see *"Pcap-only track"* at the bottom. Modules 2–8 are written around the provided pcaps, so the live VMs are a bonus that lets you capture your own traffic.
+> **No time or RAM for three VMs?** You can do **all eight modules with just the pcap files**. See *"Pcap-only track"* at the bottom, and the **"Choose your route"** section of the Lab Guide. The live VMs are a bonus that lets you capture your own traffic. Not sure your computer can run them? Read the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md) first.
 
 > ⚠️ **Isolated lab only.** Watchtower runs a plaintext login, plaintext FTP, and weak passwords on purpose. Keep it on the `GielinorNAT` NAT Network. Never bridge it onto your home/work network and never expose it to the internet.
 
@@ -122,7 +122,14 @@ All five ticked? Start with **Module 1** in the Lab Guide.
 
 ## Pcap-only track (no VMs)
 
-Just want to learn Wireshark? Install Wireshark on any computer (<https://www.wireshark.org/download.html>), download the `pcaps` folder from this repo, and work through **Modules 2–8** using the numbered pcap each module names. Skip the "capture it yourself" steps. The answers are identical.
+Just want to learn Wireshark, or don't have the hardware for three VMs? You can do **all eight modules** with no VMs at all.
+
+1. Install Wireshark on any computer (<https://www.wireshark.org/download.html>). The defaults are fine; Npcap is only for live capture.
+2. Download this repo (**Code → Download ZIP**) and extract it. The six capture files are in `labs/Systems Administration/Wireshark Labs/pcap/`.
+3. Open the **[Wireshark Lab Guide](Wireshark%20Lab%20Guide.md)** at **"Choose your route"**. It lists, module by module, what to skip. Skip only the steps marked **🧪 Full lab only**.
+4. When you've tried a module, check your work in the **[Answer Key](Wireshark%20Lab%20Answer%20Key.md)**.
+
+The answers are identical on both routes, because the pcaps use the same addresses as the full lab. You don't need Steps 0–5 above.
 
 ---
 
