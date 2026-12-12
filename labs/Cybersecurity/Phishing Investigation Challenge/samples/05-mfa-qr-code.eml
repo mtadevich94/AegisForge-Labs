@@ -1,0 +1,54 @@
+Return-Path: <helpdesk@wrkstation-it.example>
+Received: from relay.wrkstation-it.example (relay.wrkstation-it.example
+ [203.0.113.130]) by mx.wrkstation.example with ESMTP; Fri, 06 Mar 2026
+ 07:55:04 +0000
+Authentication-Results: mx.wrkstation.example; spf=softfail
+ smtp.mailfrom=wrkstation-it.example; dkim=none; dmarc=fail
+ header.from=wrkstation-it.example
+From: "IT Helpdesk" <helpdesk@wrkstation-it.example>
+To: alex.rivers@wrkstation.example
+Subject: Action required: re-enroll your MFA device
+Date: Fri, 06 Mar 2026 07:55:02 +0000
+Message-ID: <7ac28b50.05@wrkstation-it.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="lab-boundary-05-0"
+
+--lab-boundary-05-0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+We are upgrading our sign-in system. Scan the QR code below with your phone t=
+o re-enroll your MFA device before Friday 5 p.m., or your account will be loc=
+ked.
+
+IT Helpdesk
+
+--lab-boundary-05-0
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="scan-me.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAcIAAAHCAQAAAABUY/ToAAAD8klEQVR4Xu1cW4rjQAxUbwzz6UAO
+kKM4N9szzQ3io+QAC/FnwEGLSuq2M7ugnvwNUn0EZ+wMuCjUpUd3YXoP86/3fkdE+UsPyZCHZMhD
+MuQhGfKQDHlIhjz8RIaKYSCa9QMY5IZ9EC31qQso+Inv+Q7yPT0YQxML7kQ03Z+lXEZmXDHzSnyl
+ZyGiAx6qJjy59RCNIQkyEl9MPrcioiGLQ795Jb0rYckQjaHvIwpDTRIVczmsROM60HxeB5o+T8Rz
+IWJaXlmMwlC+p4f/MsRXImK+QWC2jJkL2pDceojG0MgM5UA0VS8H8T4HdUa4BXuUa1kngmlIE7Ej
+PLUoZ/nYBZ5yUTU9NTFLDXUiiobUD+0aHvPxQDyfH4WJJOaMDxGNxKHxtS0ShaF8Txeark+S1mv2
+jqtxJWZEJGBcJUC1RwTX5NZDOIZQ/EHgEYEsg2T5UhqSr3z74Korc0ZZY/QRRUMah1Q+YoUQh+xP
+L3EIaqIJz2Uc6kIUDel7qp0W76MpmTQ8ahyyVa1clkGS/ra+xWLoHURhyPwQjDWqQloaQksDy5i6
+INyo8sk41IdgGhLDrKvVF73AXbdlTNtn6an7EEtDmoNBSHJl1Ua4650LMsedcagT4TQk5UV4ZSFI
+w1KjytJ6PJKeuhuxNARtWDBSldiH5vZXLGhVXBmHOhFFQ7s6dUFNej7ezRTN5cCFaFgLEepDfwaW
+Xr4VHqMwlO/pYqtTW2FaTfRrHNL/IpYp17J+RFGfzQ/NZ7Y4hHbrdBu0h6ZxaLqfxE/XKRBlMQpD
++Z4uLA7pTEerU780zWrhyEZBMrfvRBT17WuMrfijAyDms+sjmrWhbJ29ji4E05AIRMuLqA/ZdD6u
+rBlba0aZ23cjmIYUIhBb0Db/bEm/tWWzTt2PWBpCM8wqQBqR2iTR1mTVqdja1c/5IRexNIT+qhog
+dTxb2XrX8EAL1jaZpYZ8BNMQuhk6Sr0zRa1RvzXS0g/1I5yGaiJmAyBYt2R92xKxWmPMvKwT0TSk
+7daWkmkeb/NDu+6rRqnM7bsQS0MbNMvfOvg6nV//tn1NP+QjiobqLGw96APj+HrGBw5u2OVlcmO6
+tY1nsRh6B1EY2gWZuhmozaAprNBoZUisb7mWdSGKhup71nM/bF/0rm//kA2wz4KtsCTN2Dx/qBNR
+NPTvuR9HIu3bY34IixeNkvovpxUjRjk/1ImwGpo+ZZvQuA5l4meRoTM5NkYGQK5yRaIrzBNFYSjf
+08WWdO36q7pRsW4Lqh1ZlJBa1pbcegjGUDv3w/YoSixCCMKGD/lqRaIlz/3oRhQNVXfzbeQZ5y6i
+aCjf00My5CEZ8pAMeUiGPCRDHv4CIstZCLx7u/sAAAAASUVORK5CYII=
+
+--lab-boundary-05-0--

@@ -1,0 +1,26 @@
+Return-Path: <receipts@renewal-notice-center.example>
+Received: from out.renewal-notice-center.example
+ (out.renewal-notice-center.example [192.0.2.201]) by mx.wrkstation.example
+ with ESMTP; Sat, 07 Mar 2026 11:11:13 +0000
+Authentication-Results: mx.wrkstation.example; spf=pass
+ smtp.mailfrom=renewal-notice-center.example; dkim=pass
+ header.d=renewal-notice-center.example; dmarc=pass
+ header.from=renewal-notice-center.example
+From: "Subscription Services" <receipts@renewal-notice-center.example>
+To: alex.rivers@wrkstation.example
+Subject: Your annual plan has renewed: $499.00 charged
+Date: Sat, 07 Mar 2026 11:11:11 +0000
+Message-ID: <30fe9d4c.06@renewal-notice-center.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Thank you for your purchase.
+
+Order #A-77412
+Item: Premium Protection Plan (1 year)
+Charged: $499.00 to your card on file
+
+If you did not authorize this charge, call our billing team immediately at 1-=
+555-0142 to cancel and receive a full refund. Have your account and bank deta=
+ils ready.

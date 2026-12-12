@@ -33,7 +33,9 @@ All labs share **one virtual environment**: the same VMs on the same virtual net
 | Networking | [OPNsense Benchmark Challenge](labs/Networking/OPNsense%20Benchmark%20Challenge) | Open-ended: measure the Gatehouse firewall against the CIS OPNsense Benchmark and write a hardened config, with a reason for every change | Intermediate | 4–6 hours |
 | Networking | [Detection & Beaconing Challenge](labs/Networking/Detection%20and%20Beaconing%20Challenge) | Open-ended: write Suricata rules, then hunt a hidden beacon through a night of normal traffic | Intermediate–Advanced | 4–8 hours |
 | Networking | [Network Sensor Challenge (The Sentry Post)](labs/Networking/Network%20Sensor%20Challenge) (Beta, untested) | Build a passive Suricata and Zeek sensor on the DMZ, write a rule, correlate alerts with logs, tune the noise | Intermediate | 4–6 hours |
+| Networking | [VPN Challenge (The Outpost Road)](labs/Networking/VPN%20Challenge) (Beta, untested) | Build a WireGuard and IPsec site-to-site tunnel and a remote-access VPN on OPNsense, prove encryption, then troubleshoot six faults | Intermediate | 6–8 hours |
 | Cybersecurity | [Build the SIEM](labs/Cybersecurity/Build%20the%20SIEM) (Beta, untested) | Wazuh SIEM collecting from Windows, Linux and the firewall | Intermediate | 4–6 hours |
+| Cybersecurity | [Phishing Investigation Challenge (The Mail Room)](labs/Cybersecurity/Phishing%20Investigation%20Challenge) (Beta) | Eight made-up emails: read headers, judge authentication, decode a QR code, give each a defensible verdict. No VMs | Beginner–Intermediate | 3–4 hours |
 
 ## Safety notice
 

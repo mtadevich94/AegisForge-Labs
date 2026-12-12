@@ -1,0 +1,26 @@
+Return-Path: <marcus.vale.ceo@freemail-mail.example>
+Received: from mail-out.freemail-mail.example (mail-out.freemail-mail.example
+ [192.0.2.88]) by mx.wrkstation.example with ESMTP; Wed, 04 Mar 2026 15:02:33
+ +0000
+Authentication-Results: mx.wrkstation.example; spf=pass
+ smtp.mailfrom=freemail-mail.example; dkim=pass
+ header.d=freemail-mail.example; dmarc=pass header.from=freemail-mail.example
+From: "Marcus Vale (CEO)" <marcus.vale.ceo@freemail-mail.example>
+To: alex.rivers@wrkstation.example
+Subject: Quick favor, are you at your desk?
+Date: Wed, 04 Mar 2026 15:02:31 +0000
+Message-ID: <5b3a77f2.03@freemail-mail.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Alex,
+
+I'm in a meeting and can't take calls. I need you to buy 5 gift cards, $200 e=
+ach, for a client gift. Scratch off the backs and send me the codes by reply.=
+ I'll reimburse you today.
+
+Keep this between us for now. Reply as soon as you see this.
+
+Marcus
+Sent from my phone

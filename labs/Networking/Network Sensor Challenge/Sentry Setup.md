@@ -14,7 +14,7 @@ Power SENTRY off, then **Settings → Network**:
 
 | Adapter | Attached to | Name | Advanced | Purpose |
 |---|---|---|---|---|
-| **1** | NAT Network | `GielinorNAT` | Adapter type Intel PRO/1000 MT Desktop | **Management**: updates, SSH. It has an IP address. |
+| **1** | NAT Network | `GielinorNAT` | Adapter type Intel PRO/1000 MT Desktop | **Management**: updates, SSH. Static address `10.10.10.61`. |
 | **2** | Internal Network | `realm-market` | Adapter type Intel PRO/1000 MT Desktop, **Promiscuous Mode: Allow All** | **Sensor leg**: listens on the DMZ. It will have **no IP address**. |
 
 > **Why promiscuous mode?** A normal network card ignores frames addressed to other machines. A sensor must see them all. VirtualBox only lets the VM see other VMs' traffic on an internal network if you choose **Allow All**.
@@ -27,7 +27,30 @@ Boot SENTRY. Check the adapters (names may differ):
 ip -br a
 ```
 
-Adapter 1 (`enp0s3`) should have an address from `GielinorNAT`. Adapter 2 (`enp0s8`) should be `UP` or `DOWN` with **no address**. Bring it up without an address:
+`GielinorNAT` has DHCP switched off on purpose, so Adapter 1 (`enp0s3`) needs a **static** address. SENTRY uses **`10.10.10.61`** (registered in the [Address Registry](../../Lab%20Foundations/Address%20Registry.md)). Create `/etc/netplan/50-mgmt.yaml`:
+
+```yaml
+network:
+  version: 2
+  ethernets:
+    enp0s3:
+      dhcp4: false
+      addresses: [10.10.10.61/24]
+      routes:
+        - to: default
+          via: 10.10.10.1
+      nameservers:
+        addresses: [10.10.10.1, 1.1.1.1]
+```
+
+```bash
+sudo chmod 600 /etc/netplan/50-mgmt.yaml && sudo netplan apply
+ping -c1 10.10.10.1
+```
+
+(If you installed Ubuntu with an automatic address, remove any older file in `/etc/netplan/` that also configures `enp0s3`, or the two will fight.)
+
+Adapter 2 (`enp0s8`) should be `UP` or `DOWN` with **no address**. Bring it up without an address:
 
 ```bash
 sudo ip link set enp0s8 up

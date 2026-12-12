@@ -10,6 +10,7 @@ Every network and IP address used by AegisForge labs. **Check here before you as
 | `realm-garrison` | Internal Network | `10.20.10.0/24` | Gatehouse: user LAN |
 | `realm-market` | Internal Network | `10.20.20.0/24` | Gatehouse: web tier |
 | `realm-citadel` | Internal Network | `10.20.30.0/24` | Gatehouse: management |
+| `realm-outpost` | Internal Network | `10.40.10.0/24` | VPN Challenge: the remote office |
 | *(reserved)* | TBD | `10.30.0.0/16` | Cybersecurity phase (SOC, attack networks) |
 
 Internal network names are **case-sensitive**. `realm-garrison` and `Realm-Garrison` are two different networks.
@@ -32,7 +33,10 @@ DHCP is off on purpose, so every VM gets a **static** address and nothing drifts
 | `10.10.10.51` | Linux lab VM (optional) | Second adapter on `GielinorNAT`, added for scanning; its SSH port-forward stays on Adapter 1 |
 | `10.10.10.52`–`.59` | *reserved* | Additional Linux hosts |
 | `10.10.10.60` | **SIEM01** | Wazuh SIEM (Build the SIEM) |
-| `10.10.10.61`–`.99` | *reserved* | Future labs. **Do not assign `.66`** (below) |
+| `10.10.10.61` | **SENTRY** | Passive network sensor (Network Sensor Challenge); management address only |
+| `10.10.10.62`–`.69` | *reserved* | Future labs. **Do not assign `.66`** (below) |
+| `10.10.10.70` | **FW02** WAN | Outpost firewall (VPN Challenge) |
+| `10.10.10.71`–`.99` | *reserved* | Future labs. **Do not assign `.66`** (below) |
 | `10.10.10.66` | *do not assign* | Appears inside the Packet Watch pcaps as a suspicious host; reusing it would confuse the exercises |
 | `10.10.10.100`–`.254` | free | Scratch VMs of your own |
 
@@ -46,6 +50,15 @@ DHCP is off on purpose, so every VM gets a **static** address and nothing drifts
 | `10.20.20.10` | **WEB01** |
 | `10.20.30.1` | FW01, CITADEL interface |
 | `10.20.30.10` | **ADM01** |
+
+## Outpost — 10.40.10.0/24 (VPN Challenge)
+
+| Address | Holder |
+|---|---|
+| `10.40.10.1` | FW02, LAN interface |
+| `10.40.10.10` | **OUTPOST01** |
+
+VPN tunnel networks (inside the tunnels, not on any VirtualBox network): `10.99.1.0/30` site-to-site, `10.99.2.0/24` remote access.
 
 ## Standalone
 

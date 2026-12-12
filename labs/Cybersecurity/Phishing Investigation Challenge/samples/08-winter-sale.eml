@@ -1,0 +1,25 @@
+Return-Path: <bounce-7731@em.mailservice-esp.example>
+Received: from out3.mailservice-esp.example (out3.mailservice-esp.example
+ [192.0.2.60]) by mx.wrkstation.example with ESMTP; Mon, 09 Mar 2026 10:00:03
+ +0000
+Authentication-Results: mx.wrkstation.example; spf=pass
+ smtp.mailfrom=em.mailservice-esp.example; dkim=pass
+ header.d=news.gielinorgear.example; dmarc=pass
+ header.from=news.gielinorgear.example
+From: "Gielinor Gear Co." <deals@news.gielinorgear.example>
+To: alex.rivers@wrkstation.example
+Subject: !!! LAST CHANCE: 48 HOURS ONLY - 60% OFF EVERYTHING !!!
+Date: Mon, 09 Mar 2026 10:00:00 +0000
+Message-ID: <9e8d7c6b.08@news.gielinorgear.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://news.gielinorgear.example/unsubscribe?id=7731>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+WINTER SALE ENDS SOON!
+
+Save 60% on boots, packs and tents. Shop now: https://news.gielinorgear.examp=
+le/sale
+
+You are receiving this because you subscribed at gielinorgear.example. Unsubs=
+cribe: https://news.gielinorgear.example/unsubscribe?id=3D7731

@@ -16,6 +16,9 @@ Every VM in the AegisForge lab environment. For build steps and verify commands,
 | **FW01** | 🆕 | OPNsense (FreeBSD) | 2 GB (4 GB with IDS) | 12 GB | WAN `GielinorNAT` + three internal networks | WAN `10.10.10.5`; `10.20.10.1` / `.20.1` / `.30.1` | [FW01](VM%20Cards/FW01.md) |
 | **WEB01** | 🆕 | Ubuntu Server 24.04 | 1 GB | 10 GB | `realm-market` | `10.20.20.10` | [WEB01](VM%20Cards/WEB01.md) |
 | **ADM01** | 🆕 | Ubuntu Server 24.04 | 1 GB | 10 GB | `realm-citadel` | `10.20.30.10` | [ADM01](VM%20Cards/ADM01.md) |
+| **SENTRY** | 🆕 | Ubuntu Server 24.04 | 4 GB | 25 GB | `GielinorNAT` (management) + `realm-market` (listen only) | `10.10.10.61` | [SENTRY](VM%20Cards/SENTRY.md) |
+| **FW02** | 🆕 | OPNsense (FreeBSD) | 2 GB | 12 GB | WAN `GielinorNAT` + LAN `realm-outpost` | WAN `10.10.10.70`; LAN `10.40.10.1` | [FW02](VM%20Cards/FW02.md) |
+| **OUTPOST01** | 🆕 | Ubuntu Server 24.04 | 1 GB | 10 GB | `realm-outpost` | `10.40.10.10` | [OUTPOST01](VM%20Cards/OUTPOST01.md) |
 | **VULN01** | ✅ | Ubuntu Server 24.04 | 4 GB | 30 GB | `GielinorNAT` | `10.10.10.50` | [VULN01](VM%20Cards/VULN01.md) |
 | **KALI01** | 🕓 | Kali Linux | TBD | TBD | TBD | reserved, see registry | [Reserved](VM%20Cards/Reserved.md) |
 | **SIEM01** | ✅ | Ubuntu Server 24.04 (Wazuh) | 8 GB | 60 GB | `GielinorNAT` | `10.10.10.60` | [SIEM01](VM%20Cards/SIEM01.md) |

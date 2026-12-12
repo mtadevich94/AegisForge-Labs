@@ -1,0 +1,32 @@
+Return-Path: <dana.whitlock@rea1m-supplies.example>
+Received: from mail.rea1m-supplies.example (mail.rea1m-supplies.example
+ [198.51.100.77]) by mx.wrkstation.example with ESMTP; Thu, 05 Mar 2026
+ 09:21:46 +0000
+Authentication-Results: mx.wrkstation.example; spf=pass
+ smtp.mailfrom=rea1m-supplies.example; dkim=pass
+ header.d=rea1m-supplies.example; dmarc=pass
+ header.from=rea1m-supplies.example
+From: "Dana Whitlock" <dana.whitlock@rea1m-supplies.example>
+To: alex.rivers@wrkstation.example
+Subject: RE: PO 5530 - updated remittance details
+Date: Thu, 05 Mar 2026 09:21:44 +0000
+Message-ID: <e41d0a96.04@rea1m-supplies.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Alex,
+
+Following up on PO 5530. Our bank has changed, so please use the new account =
+for this and all future payments. New details are below. Please confirm once =
+the transfer is scheduled.
+
+  Bank: Example Savings Bank
+  Account: 00-000-0000 (fictional)
+
+Thanks,
+Dana Whitlock
+Realm Supplies
+
+On Mon, 02 Mar 2026, Alex Rivers wrote:
+> Please send the invoice for PO 5530 to ap@realm-supplies.example

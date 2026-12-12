@@ -1,0 +1,39 @@
+Return-Path: <billing@brightleaf-logistics.example>
+Received: from smtp.brightleaf-logistics.example
+ (smtp.brightleaf-logistics.example [198.51.100.23]) by mx.wrkstation.example
+ with ESMTP; Tue, 03 Mar 2026 13:40:57 +0000
+Authentication-Results: mx.wrkstation.example; spf=pass
+ smtp.mailfrom=brightleaf-logistics.example; dkim=pass
+ header.d=brightleaf-logistics.example; dmarc=pass
+ header.from=brightleaf-logistics.example
+From: "Accounts Receivable" <billing@brightleaf-logistics.example>
+To: alex.rivers@wrkstation.example
+Subject: Invoice 2291 overdue - see attached
+Date: Tue, 03 Mar 2026 13:40:55 +0000
+Message-ID: <c7d90e11.02@brightleaf-logistics.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="lab-boundary-02-0"
+
+--lab-boundary-02-0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+Your invoice 2291 is now 30 days overdue. Please open the attached document a=
+nd click 'Enable Content' to view the payment details.
+
+Thanks,
+Accounts Receivable
+(This company has never contacted you before.)
+
+--lab-boundary-02-0
+Content-Type: application/vnd.ms-word.document.macroEnabled.12
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_2291.docm"
+MIME-Version: 1.0
+
+SU5FUlQgTEFCIEZJTEUuIFRoaXMgaXMgcGxhaW4gdGV4dCwgbm90IGEgV29yZCBkb2N1bWVudC4g
+Tm90aGluZyBoZXJlIGNhbiBydW4uCg==
+
+--lab-boundary-02-0--

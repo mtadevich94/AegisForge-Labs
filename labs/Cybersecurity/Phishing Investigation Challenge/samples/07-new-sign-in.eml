@@ -1,0 +1,28 @@
+Return-Path: <bounces@accounts.wrkstation.example>
+Received: from smtp.accounts.wrkstation.example
+ (smtp.accounts.wrkstation.example [198.51.100.9]) by mx.wrkstation.example
+ with ESMTP; Sun, 08 Mar 2026 06:30:02 +0000
+Authentication-Results: mx.wrkstation.example; spf=pass
+ smtp.mailfrom=accounts.wrkstation.example; dkim=pass
+ header.d=wrkstation.example; dmarc=pass
+ header.from=accounts.wrkstation.example
+From: "Wrkstation Sign-in" <no-reply@accounts.wrkstation.example>
+To: alex.rivers@wrkstation.example
+Subject: New sign-in to your Wrkstation account
+Date: Sun, 08 Mar 2026 06:30:00 +0000
+Message-ID: <1a2b3c4d.07@accounts.wrkstation.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Alex,
+
+We noticed a new sign-in to your account.
+
+  Device: Windows laptop
+  Time: 8 Mar 2026, 06:29 UTC
+
+If this was you, no action is needed. If it was not, review your recent activ=
+ity at https://accounts.wrkstation.example/security and change your password.
+
+The Wrkstation Accounts Team
