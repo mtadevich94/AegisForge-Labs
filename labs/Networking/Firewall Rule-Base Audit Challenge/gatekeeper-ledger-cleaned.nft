@@ -2,9 +2,9 @@
 #
 # THE GATEKEEPER'S LEDGER: REFERENCE CLEAN-UP
 # ----------------------------------------------------------------------
-# One defensible answer to the audit, written against "Intended Policy.md".
+# One defensible answer to the audit, written against "02 Intended Policy.md".
 # It is NOT the only right answer: yours may keep or drop different "decision"
-# rules, as long as you can defend each choice. See "Auditor's Key.md".
+# rules, as long as you can defend each choice. See "05 Auditor's Key.md".
 #
 # Check the syntax safely (this does not load or apply anything):
 #     nft -c -f gatekeeper-ledger-cleaned.nft

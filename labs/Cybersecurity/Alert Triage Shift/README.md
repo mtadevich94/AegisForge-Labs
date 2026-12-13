@@ -37,10 +37,10 @@ The Watchfire is lit and the sentries are reporting. It is your first night on t
 
 | File | What it is |
 |---|---|
-| **Shift Guide.md** | Run the shift, then work the queue |
-| **Triage Method.md** | The checklist to use on every alert (read first) |
-| **Ticket Template.md** | One ticket per finding |
-| **Shift Answer Key.md** | The model verdicts. Look *after* you have written your own |
+| **01 Triage Method.md** | The checklist to use on every alert (read first) |
+| **02 Shift Guide.md** | Run the shift, then work the queue |
+| **03 Ticket Template.md** | One ticket per finding |
+| **04 Shift Answer Key.md** | The model verdicts. Look *after* you have written your own |
 | `shift-linux.sh` | Events on WATCHTOWER |
 | `Run-Shift-WKS01.ps1` | Events on WKS01, and writes today's change calendar |
 | `SHA256SUMS` | Checksums for the two scripts |
@@ -59,6 +59,6 @@ Rule IDs and alert wording differ between Wazuh releases. The answer key describ
 
 ## Status and reporting problems
 
-**Status: Beta, untested.** The scripts have not been run on fresh VMs, and the Wazuh alerts have not been confirmed against a live SIEM; the answer key describes what to expect and may need adjusting to what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) explains what "Tested" will mean.
+**Status: Beta, untested.** The scripts have not been run on fresh VMs, and the Wazuh alerts have not been confirmed against a live SIEM; the answer key describes what to expect and may need adjusting to what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/08%20Lab%20Status%20and%20Reporting%20Problems.md) explains what "Tested" will mean.
 
 **Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BTriage%20Shift%5D%20). Say which step, what you expected and what happened. **Never post passwords or details of your real network.**

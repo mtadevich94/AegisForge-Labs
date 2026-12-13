@@ -9,7 +9,7 @@ The most-shared VM in the fleet. It has two states so that no lab forces you to 
 | **Network** | `GielinorNAT` (flat realm) or `realm-garrison` (Gatehouse) |
 | **Address** | `10.10.10.20/24` static, gateway `10.10.10.1`, DNS `10.10.10.10` (flat realm); DHCP from FW01 in the Gatehouse |
 | **Built by** | Windows Lab series; the Gatehouse and Packet Watch reuse it |
-| **Accounts** | `labadmin` is the local administrator (create it at install; it is also the break-glass account). `GIELINOR\student` is a standard user, only in the domain-joined state. See [Lab Account Standard](../Lab%20Account%20Standard.md). |
+| **Accounts** | `labadmin` is the local administrator (create it at install; it is also the break-glass account). `GIELINOR\student` is a standard user, only in the domain-joined state. See [Lab Account Standard](../04%20Lab%20Account%20Standard.md). |
 
 ## The two states
 

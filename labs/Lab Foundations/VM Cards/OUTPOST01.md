@@ -8,7 +8,7 @@
 | **Address** | `10.40.10.10/24`, gateway `10.40.10.1` (FW02) |
 | **Role** | The user machine at the remote office |
 | **Built by** | VPN Challenge (Networking) |
-| **Accounts** | One admin user with `sudo` chosen at install. See [Lab Account Standard](../Lab%20Account%20Standard.md) |
+| **Accounts** | One admin user with `sudo` chosen at install. See [Lab Account Standard](../04%20Lab%20Account%20Standard.md) |
 
 ## Build
 

@@ -4,7 +4,7 @@ Take a flat, wide-open network and turn it into **four defended zones** behind a
 
 Part of **Project AegisForge** → **Network Engineer path** → *Phase 1: Secure Network Design & Hardening* → the **Secure Segmented Network** project.
 
-> **Requires:** [FW01](../../Lab%20Foundations/VM%20Cards/FW01.md), [WEB01](../../Lab%20Foundations/VM%20Cards/WEB01.md) and [ADM01](../../Lab%20Foundations/VM%20Cards/ADM01.md) (built in this lab); [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md) in its **minimal** state (a linked clone is recommended); [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md); the shared `GielinorNAT` network ([setup](../../Lab%20Foundations/VirtualBox%20and%20GielinorNAT.md)). **DC01 and SRV01 are not needed.**
+> **Requires:** [FW01](../../Lab%20Foundations/VM%20Cards/FW01.md), [WEB01](../../Lab%20Foundations/VM%20Cards/WEB01.md) and [ADM01](../../Lab%20Foundations/VM%20Cards/ADM01.md) (built in this lab); [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md) in its **minimal** state (a linked clone is recommended); [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md); the shared `GielinorNAT` network ([setup](../../Lab%20Foundations/02%20VirtualBox%20and%20GielinorNAT.md)). **DC01 and SRV01 are not needed.**
 > **Leaves behind:** WKS01 on `realm-garrison` using DHCP from FW01, a firewall with a complete four-zone policy, `00-flat-baseline` snapshots on every VM. Cleaning-up steps at the end of the Guide return WKS01 to the flat realm.
 > **Reset:** restore every VM to `00-flat-baseline`.
 > **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
@@ -78,17 +78,17 @@ flowchart TB
 
 **Short on RAM?** WATCHTOWER can stay powered off for Modules 1–3, 5 and 6; you only need it for the "outside" tests in Modules 4, 7 and 8. See *RAM budget* in the setup guide.
 
-**Never used any of this before?** Read **Segmentation Lab Primer.md** first. It is a 20-minute read that explains firewalls, zones, VirtualBox networking, and just enough Linux and Windows to follow along.
+**Never used any of this before?** Read **01 Segmentation Lab Primer.md** first. It is a 20-minute read that explains firewalls, zones, VirtualBox networking, and just enough Linux and Windows to follow along.
 
 ## Files
 
 | File | What it is |
 |---|---|
-| **Segmentation Lab Primer.md** | Concepts and tools explained from scratch — read first if OPNsense, VirtualBox or Linux are new to you |
-| **Segmentation Lab Environment Setup.md** | Build FW01, WEB01 and ADM01, connect the zones, verify (start here once you've read the primer) |
-| **Segmentation Lab Guide.md** | The lab — eight modules |
-| **Segmentation Lab Answer Key.md** | Check your work *after* you've tried |
-| **Segmentation Lab Troubleshooting.md** | "It doesn't work" fixes, ordered by how often they happen |
+| **01 Segmentation Lab Primer.md** | Concepts and tools explained from scratch — read first if OPNsense, VirtualBox or Linux are new to you |
+| **02 Segmentation Lab Environment Setup.md** | Build FW01, WEB01 and ADM01, connect the zones, verify (start here once you've read the primer) |
+| **03 Segmentation Lab Guide.md** | The lab — eight modules |
+| **04 Segmentation Lab Troubleshooting.md** | "It doesn't work" fixes, ordered by how often they happen |
+| **05 Segmentation Lab Answer Key.md** | Check your work *after* you've tried |
 | `setup-segmentation-host.sh` | WEB01 / ADM01: static IP, nginx services, log receiver (`--role web` or `--role adm`) |
 | `Setup-SegmentationLab-WKS01.ps1` | WKS01: a test "canary" service on port 8080 and ping allowed (supports `-Remove`) |
 | `segtest.sh` / `Test-Segmentation.ps1` | The **test matrix**: tries each connection and tells you PASS/FAIL against your policy (Linux / Windows) |
@@ -115,6 +115,6 @@ Current: **v1.0.0**. Scripts, guides, and answer key move together.
 
 ## Status and reporting problems
 
-**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/08%20Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
 
 **Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BGatehouse%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

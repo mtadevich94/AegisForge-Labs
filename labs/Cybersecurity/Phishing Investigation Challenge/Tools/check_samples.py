@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Maintainer check: confirm every claim in 'Phishing Answer Key.md' is really in the samples.
+"""Maintainer check: confirm every claim in '04 Phishing Answer Key.md' is really in the samples.
 Run from this folder:  python3 check_samples.py   (exits non-zero on any failure)"""
 import email, os, re, sys, hashlib
 from email import policy

@@ -8,7 +8,7 @@ Part of **Project AegisForge** → **Student path** → *Phase 1*.
 > **Leaves behind:** a Linux VM with the lab's characters (users and groups), puzzle files, a loopback NFS export and a baseline firewall rule. Root SSH login is turned **off**, and you work as `student` from then on. Take `linux-start` after the setup script finishes.
 > **Reset:** restore the VM to `linux-start` to redo any module. To start completely over, restore `post-install-clean` and run the setup script again.
 > **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
-> **Don't have the VM yet?** Start with the [AlmaLinux VirtualBox Setup Guide](AlmaLinux%20VirtualBox%20Setup%20Guide.md).
+> **Don't have the VM yet?** Start with the [AlmaLinux VirtualBox Setup Guide](01%20AlmaLinux%20VirtualBox%20Setup%20Guide.md).
 
 ## What you'll learn
 
@@ -35,12 +35,12 @@ Part of **Project AegisForge** → **Student path** → *Phase 1*.
 
 | File | What it is |
 |---|---|
-| **AlmaLinux VirtualBox Setup Guide.md** | Build the VM: download the ISO, install, set up the SSH port-forward, take a snapshot (start here) |
+| **01 AlmaLinux VirtualBox Setup Guide.md** | Build the VM: download the ISO, install, set up the SSH port-forward, take a snapshot (start here) |
 | `Linux Administration Lab Setup Bash Script.txt` | Run once as `root` on the fresh VM. It builds the lab world. **Read it before you run it.** |
-| **Linux Administration Lab Guide.md** | The lab itself: twelve modules |
-| **Linux Commands Cheat Sheet.md** | Commands grouped by task. Keep it open. |
-| **Linux Regex and grep Cheat Sheet.md** | Patterns and worked examples for Module 5 |
-| **Linux Administration Lab Answer Key.md** | Check your work *after* you've tried |
+| **02 Linux Administration Lab Guide.md** | The lab itself: twelve modules |
+| **03 Linux Commands Cheat Sheet.md** | Commands grouped by task. Keep it open. |
+| **04 Linux Regex and grep Cheat Sheet.md** | Patterns and worked examples for Module 5 |
+| **05 Linux Administration Lab Answer Key.md** | Check your work *after* you've tried |
 
 ## Safety — please read
 
@@ -61,6 +61,6 @@ Free: VirtualBox and AlmaLinux.
 
 ## Status and reporting problems
 
-**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/08%20Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
 
 **Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BLinux%20Administration%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

@@ -41,10 +41,10 @@ The Gatehouse is built, the walls hold, and the logs go to the Citadel. But the 
 
 | File | What it is |
 |---|---|
-| **Sentry Setup.md** | Build SENTRY, attach it to the DMZ, install Suricata and Zeek, verify |
-| **Sentry Guide.md** | The lab, six modules |
-| **Sentry Answer Key.md** | Check your work *after* you try |
-| **Sensor Report Template.md** | The deliverable: what you built, saw, tuned and could not see |
+| **01 Sentry Setup.md** | Build SENTRY, attach it to the DMZ, install Suricata and Zeek, verify |
+| **02 Sentry Guide.md** | The lab, six modules |
+| **03 Sensor Report Template.md** | The deliverable: what you built, saw, tuned and could not see |
+| **04 Sentry Answer Key.md** | Check your work *after* you try |
 
 ## Safety — please read
 
@@ -59,6 +59,6 @@ Written against **Ubuntu 24.04**, **Suricata 7.0.x** (the version in Ubuntu's ow
 
 ## Status and reporting problems
 
-**Status: Beta, untested.** This draft has not been run end to end on fresh VMs. Package names, repository addresses and file paths may need adjusting; where a step depends on an outside website (Zeek's package repository, Suricata rule sources) the guide says where to find the current instructions. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) explains what "Tested" will mean.
+**Status: Beta, untested.** This draft has not been run end to end on fresh VMs. Package names, repository addresses and file paths may need adjusting; where a step depends on an outside website (Zeek's package repository, Suricata rule sources) the guide says where to find the current instructions. [Lab Status and Reporting Problems](../../Lab%20Foundations/08%20Lab%20Status%20and%20Reporting%20Problems.md) explains what "Tested" will mean.
 
 **Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BSentry%20Post%5D%20). Say which module and step, what you expected, what happened, and your VirtualBox version. **Never post passwords or details of your real network.**

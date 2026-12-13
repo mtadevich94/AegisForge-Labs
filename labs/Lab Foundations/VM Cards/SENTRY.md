@@ -8,7 +8,7 @@
 | **Addresses** | Management `10.10.10.61/24`, gateway `10.10.10.1`. The sensor leg has none |
 | **Role** | Runs Suricata and Zeek on the Gatehouse DMZ |
 | **Built by** | Network Sensor Challenge (Networking) |
-| **Accounts** | One admin user with `sudo` chosen at install. See [Lab Account Standard](../Lab%20Account%20Standard.md) |
+| **Accounts** | One admin user with `sudo` chosen at install. See [Lab Account Standard](../04%20Lab%20Account%20Standard.md) |
 
 ## Build
 

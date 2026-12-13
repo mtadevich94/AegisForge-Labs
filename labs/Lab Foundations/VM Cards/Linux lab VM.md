@@ -7,7 +7,7 @@
 | **Network** | VirtualBox default **NAT** (standalone, not on `GielinorNAT`) |
 | **Access** | Port-forward: host `127.0.0.1:2222` → guest port 22 |
 | **Built by** | Linux Administration lab (Student) |
-| **Accounts** | `root` for the first login only, then `student` / `ChangeMe123!` with `sudo` (the setup script creates it and turns root SSH off). See [Lab Account Standard](../Lab%20Account%20Standard.md). |
+| **Accounts** | `root` for the first login only, then `student` / `ChangeMe123!` with `sudo` (the setup script creates it and turns root SSH off). See [Lab Account Standard](../04%20Lab%20Account%20Standard.md). |
 
 ## Build
 

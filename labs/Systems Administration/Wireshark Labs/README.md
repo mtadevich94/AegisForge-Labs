@@ -2,7 +2,7 @@
 
 Learn to read network traffic the way a defender does. Eight story-driven modules take you from "what is a packet?" to writing a full incident report from a capture — using free tools, in a lab you can run on your own laptop.
 
-> **Requires:** *Pcap-only route:* nothing but Wireshark and the `pcap/` folder. *Full lab:* [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md) in its minimal state and [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md) (built in this lab); DC01 is optional. Not sure your computer can run them? See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md).
+> **Requires:** *Pcap-only route:* nothing but Wireshark and the `pcap/` folder. *Full lab:* [WKS01](../../Lab%20Foundations/VM%20Cards/WKS01.md) in its minimal state and [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md) (built in this lab); DC01 is optional. Not sure your computer can run them? See the [Hardware and Resource Guide](../../Lab%20Foundations/01%20Hardware%20and%20Resource%20Guide.md).
 > **Leaves behind:** *Pcap-only:* your notes and an incident report. *Full lab:* WATCHTOWER built and snapshotted `watchtower-ready`, WKS01 with Wireshark and `C:\GielinorWatch` snapshotted `packet-watch-ready`, plus your notes and report.
 > **Reset:** *Full lab:* restore WATCHTOWER to `watchtower-ready` and WKS01 to `packet-watch-ready`. Pcap-only: nothing to reset.
 > **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
@@ -23,7 +23,7 @@ Learn to read network traffic the way a defender does. Eight story-driven module
 | Track | You need | Covers |
 |---|---|---|
 | **Pcap-only** (no VMs, easiest) | Wireshark on any computer + the `pcap/` folder | **All eight modules.** Skip only the steps marked 🧪 *Full lab only*. Module 1 uses `01-warmup.pcap` instead of your own capture |
-| **Full lab** | Two or three VirtualBox VMs: Ubuntu server + Windows 11 (+ optional DC01). See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md) | Everything, including the 🧪 steps that capture your own traffic |
+| **Full lab** | Two or three VirtualBox VMs: Ubuntu server + Windows 11 (+ optional DC01). See the [Hardware and Resource Guide](../../Lab%20Foundations/01%20Hardware%20and%20Resource%20Guide.md) | Everything, including the 🧪 steps that capture your own traffic |
 
 **On the pcap-only track you don't build anything.** Install Wireshark, download the `pcap/` folder, and open the Lab Guide at **"Choose your route"**. It lists what to skip in each module. The answers are the same on both tracks.
 
@@ -33,10 +33,10 @@ Learn to read network traffic the way a defender does. Eight story-driven module
 
 | File | What it is |
 |---|---|
-| **Wireshark Lab Environment Setup.md** | Build the VMs, run the setup scripts, verify (start here for the full lab) |
-| **Wireshark Lab Guide.md** | The lab itself, eight modules. **Start here for the pcap-only track**, at "Choose your route" |
-| **Wireshark Lab Answer Key.md** | Check your work *after* you've tried. Every answer was verified against the pcaps |
-| **Wireshark Cheat Sheet.md** | Filters, menu paths, file signatures and OS-fingerprinting tables. Keep it open while you work |
+| **01 Wireshark Lab Environment Setup.md** | Build the VMs, run the setup scripts, verify (start here for the full lab) |
+| **02 Wireshark Lab Guide.md** | The lab itself, eight modules. **Start here for the pcap-only track**, at "Choose your route" |
+| **03 Wireshark Cheat Sheet.md** | Filters, menu paths, file signatures and OS-fingerprinting tables. Keep it open while you work |
+| **04 Wireshark Lab Answer Key.md** | Check your work *after* you've tried. Every answer was verified against the pcaps |
 | `setup-watchtower-server.sh` | Ubuntu: installs the intentionally-insecure Watchtower (web portal, FTP, HTTPS) |
 | `Setup-WiresharkLab-WKS01.ps1` | Windows 11: installs Wireshark, sets up `C:\GielinorWatch`, tests connectivity |
 | `Invoke-GarrisonTraffic.ps1` | Windows 11: generates live traffic for you to capture |
@@ -62,6 +62,6 @@ Current: **v1.0.0**. Scripts and pcaps move together — if you pull updates, re
 
 ## Status and reporting problems
 
-**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/08%20Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
 
 **Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BPacket%20Watch%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

@@ -8,8 +8,8 @@ You don't have to do the roadmaps in order. You do have to have the VMs a lab ne
 
 ## How to jump in anywhere (the 5-step routine)
 
-1. **Set up the host once.** Read **VirtualBox and GielinorNAT.md** (install VirtualBox, create the shared `GielinorNAT` network). Skip anything you've already done.
-2. **Open the lab you want** and read its **Requires** block at the top of its README. It lists the VMs and the state each must be in. If the lab has scripts, see **Getting the Lab Files.md** for how to get them onto a VM.
+1. **Set up the host once.** Read **02 VirtualBox and GielinorNAT.md** (install VirtualBox, create the shared `GielinorNAT` network). Skip anything you've already done.
+2. **Open the lab you want** and read its **Requires** block at the top of its README. It lists the VMs and the state each must be in. If the lab has scripts, see **03 Getting the Lab Files.md** for how to get them onto a VM.
 3. **Look each VM up in `VM Cards/`.** Every card has: how to build it, the address it uses, the "ready when" state, and a one-line check that proves it.
 4. **Build only what's missing.** Run each check on the VMs you already have. If a check passes, you're done with that VM.
 5. **Snapshot before you start**, using the naming convention below, so you can always roll back.
@@ -22,13 +22,14 @@ When you finish a lab, its **Leaves behind** block tells you what state your VMs
 
 | File | What it is |
 |---|---|
-| **Getting the Lab Files.md** | How to get the scripts, pcaps and guides from GitHub onto a VM: clone, ZIP, or one file at a time, plus how to verify them |
-| **Lab Status and Reporting Problems.md** | Which labs are Tested or Beta, what has been checked so far, and how to report a problem on GitHub |
-| **Hardware and Resource Guide.md** | What your computer needs, which computers won't work, and what each lab needs. Includes the labs that need no VMs |
-| **VirtualBox and GielinorNAT.md** | One-time host setup: VirtualBox, the shared networks, snapshots, start/stop order, RAM budgets |
-| **Lab Fleet Catalog.md** | Every VM in one table, which labs use it, and a lab-by-VM requirements matrix |
-| **Address Registry.md** | Every network and IP address, plus the ranges reserved for future labs — so labs never collide |
-| **Lab Account Standard.md** | Which account to use on every VM, how to get admin rights, and the lab passwords |
+| **01 Hardware and Resource Guide.md** | What your computer needs, which computers won't work, and what each lab needs. Includes the labs that need no VMs |
+| **02 VirtualBox and GielinorNAT.md** | One-time host setup: VirtualBox, the shared networks, snapshots, start/stop order, RAM budgets |
+| **03 Getting the Lab Files.md** | How to get the scripts, pcaps and guides from GitHub onto a VM: clone, ZIP, or one file at a time, plus how to verify them |
+| **04 Lab Account Standard.md** | Which account to use on every VM, how to get admin rights, and the lab passwords |
+| **05 Containers in Five Commands.md** | What a container is, how to run Docker inside one Ubuntu VM, and the five commands you need. Optional: read it if a lab says it uses Docker |
+| **06 Lab Fleet Catalog.md** | Every VM in one table, which labs use it, and a lab-by-VM requirements matrix |
+| **07 Address Registry.md** | Every network and IP address, plus the ranges reserved for future labs — so labs never collide |
+| **08 Lab Status and Reporting Problems.md** | Which labs are Tested or Beta, what has been checked so far, and how to report a problem on GitHub |
 | **VM Cards/** | One page per VM: build, ready-when state, verify command, snapshot name |
 
 ## The two "eras" of the lab network

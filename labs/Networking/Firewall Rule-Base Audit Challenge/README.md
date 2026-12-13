@@ -4,9 +4,9 @@ Years have passed since the Gatehouse was raised. The Gatekeeper moved on, and e
 
 The Council has called you in as an **auditor**. Before the next review they want to know one thing: **does the Realm's firewall still do what the Council approved, or has it quietly become something else?**
 
-You have two things: the **[Intended Policy](Intended%20Policy.md)** (what the firewall should do) and **[the Ledger](gatekeeper-ledger.nft)** (what it actually does: 54 rules, 91 days of hit counters). Your job is to find every place they disagree, decide what to do about each one, and prove your fixes don't break what the Realm needs.
+You have two things: the **[Intended Policy](02%20Intended%20Policy.md)** (what the firewall should do) and **[the Ledger](gatekeeper-ledger.nft)** (what it actually does: 54 rules, 91 days of hit counters). Your job is to find every place they disagree, decide what to do about each one, and prove your fixes don't break what the Realm needs.
 
-This is an **open-ended challenge**, not a step-by-step lab. You decide the order, you defend your decisions. The **[Audit Checklist](Audit%20Checklist.md)** is your cross-reference and the **[Report Template](Audit%20Report%20Template.md)** is what you hand in.
+This is an **open-ended challenge**, not a step-by-step lab. You decide the order, you defend your decisions. The **[Audit Checklist](03%20Audit%20Checklist.md)** is your cross-reference and the **[Report Template](04%20Audit%20Report%20Template.md)** is what you hand in.
 
 Part of **Project AegisForge** → **Network Engineer path** → *Phase 1: Secure Network Design & Hardening* → the **Firewall Rule-Base Audit** project.
 
@@ -15,18 +15,18 @@ Part of **Project AegisForge** → **Network Engineer path** → *Phase 1: Secur
 > **Requires:** no VMs. A text editor and the files in this folder. *Optional:* any Linux machine with `nftables` installed (for example [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md)) to syntax-check your clean-up. *Recommended first:* the [Gatehouse lab](../Network%20Segmentation%20Labs/README.md), so the zones and addresses are familiar.
 > **Leaves behind:** a written audit report and a cleaned ruleset. Nothing is installed or changed on any VM.
 > **Reset:** download `gatekeeper-ledger.nft` again.
-> **Your computer:** Any computer with a text editor. No VMs are needed. See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md).
+> **Your computer:** Any computer with a text editor. No VMs are needed. See the [Hardware and Resource Guide](../../Lab%20Foundations/01%20Hardware%20and%20Resource%20Guide.md).
 > **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
 
 ## New to rule-base audits?
 
-Read **[Firewall Audit Concepts](Firewall%20Audit%20Concepts.md)** first. It explains, with a small made-up ruleset, what first-match ordering, default deny, least privilege, shadowed rules, hit counters and egress control are, and why auditors care about each. The Checklist then tells you what to look for.
+Read **[Firewall Audit Concepts](01%20Firewall%20Audit%20Concepts.md)** first. It explains, with a small made-up ruleset, what first-match ordering, default deny, least privilege, shadowed rules, hit counters and egress control are, and why auditors care about each. The Checklist then tells you what to look for.
 
 ## Why nftables, when the Gatehouse uses OPNsense?
 
 OPNsense is built on `pf`, and a `pf` ruleset can't be checked or read without OPNsense running. **nftables** is the Linux firewall language. It is plain text, free, readable top to bottom, and `nft -c` can check a file without loading it. The audit skills are the same on any firewall: shadowed rules, any/any rules, dead rules and missing egress control look identical on pf, iptables, Cisco ASA, Palo Alto or a cloud security group. If you can audit this, you can audit those.
 
-You don't need to know nftables. Every rule is one line, and the **[Audit Checklist](Audit%20Checklist.md)** shows how to read them.
+You don't need to know nftables. Every rule is one line, and the **[Audit Checklist](03%20Audit%20Checklist.md)** shows how to read them.
 
 ## Before you start
 
@@ -59,7 +59,7 @@ Write your cleaned version in a new file. Check it with `nft -c -f your-file.nft
 
 ### 6. Report
 
-Use the **[Report Template](Audit%20Report%20Template.md)**: findings, change plan, a before-and-after table, and the risk you chose to leave. Finish with a one-paragraph summary a non-technical Council member could act on.
+Use the **[Report Template](04%20Audit%20Report%20Template.md)**: findings, change plan, a before-and-after table, and the risk you chose to leave. Finish with a one-paragraph summary a non-technical Council member could act on.
 
 ## What counts as done
 
@@ -93,12 +93,12 @@ Put the report in your **Public Learning Log** repo. A cleaned ruleset and a cle
 
 | File | What it is |
 |---|---|
-| **Intended Policy.md** | What the Council approved. Read this first |
+| **01 Firewall Audit Concepts.md** | What each audit idea is and why it matters, with a small worked example that is not the Ledger |
+| **02 Intended Policy.md** | What the Council approved. Read this before you open the Ledger |
 | `gatekeeper-ledger.nft` | The Ledger: the ruleset to audit, with 91 days of hit counters |
-| **Firewall Audit Concepts.md** | What each audit idea is and why it matters, with a small worked example that is not the Ledger |
-| **Audit Checklist.md** | Categories of problems, with what to check, why it matters and where to look |
-| **Audit Report Template.md** | What you hand in |
-| **Auditor's Key.md** | The planted findings, the traps, and a model change plan. Open it only *after* you've written your own |
+| **03 Audit Checklist.md** | Categories of problems, with what to check, why it matters and where to look |
+| **04 Audit Report Template.md** | What you hand in |
+| **05 Auditor's Key.md** | The planted findings, the traps, and a model change plan. Open it only *after* you've written your own |
 | `gatekeeper-ledger-cleaned.nft` | One defensible clean-up. Open it only *after* you've written your own |
 | `SHA256SUMS` | Checksums so you can verify the files weren't altered |
 
@@ -112,6 +112,6 @@ Current: **v1.0.0**.
 
 ## Status and reporting problems
 
-**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/08%20Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
 
 **Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BFirewall%20Audit%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

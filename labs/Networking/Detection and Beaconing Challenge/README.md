@@ -4,21 +4,21 @@ The Gatehouse is built, the walls are up, and the Gatekeeper has gone to bed. So
 
 In this challenge you do both halves of network detection: **write rules** that catch known-bad patterns, then **hunt** through a night of ordinary traffic for the one connection that is quietly phoning home.
 
-This is an **open-ended challenge**, not a step-by-step lab. The **[Detection Checklist](Detection%20Checklist.md)** is your cross-reference and the **[Report Template](Detection%20Report%20Template.md)** is what you hand in.
+This is an **open-ended challenge**, not a step-by-step lab. The **[Detection Checklist](04%20Detection%20Checklist.md)** is your cross-reference and the **[Report Template](05%20Detection%20Report%20Template.md)** is what you hand in.
 
 Part of **Project AegisForge** → **Network Engineer path** → *Phase 2: Monitoring, Detection & Response* → the **Write and Test Detection Rules** and **Hunt for Beaconing in Network Metadata** projects.
 
 ---
 
-> **Requires:** [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md) (or any Ubuntu 24.04 machine) with Suricata and tshark installed (see the **[Detection Lab Setup](Detection%20Lab%20Setup.md)**). The three captures in `pcap/` (`05-scan` and `06-incident` are copies of the Packet Watch captures, so you do not need that lab's folder). *Recommended first:* [Packet Watch](../../Systems%20Administration/Wireshark%20Labs/README.md), whose `05-scan` and `06-incident` captures are used here, and the [Gatehouse](../Network%20Segmentation%20Labs/README.md) Module 8, where Suricata first appears.
+> **Requires:** [WATCHTOWER](../../Lab%20Foundations/VM%20Cards/WATCHTOWER.md) (or any Ubuntu 24.04 machine) with Suricata and tshark installed (see the **[Detection Lab Setup](01%20Detection%20Lab%20Setup.md)**). The three captures in `pcap/` (`05-scan` and `06-incident` are copies of the Packet Watch captures, so you do not need that lab's folder). *Recommended first:* [Packet Watch](../../Systems%20Administration/Wireshark%20Labs/README.md), whose `05-scan` and `06-incident` captures are used here, and the [Gatehouse](../Network%20Segmentation%20Labs/README.md) Module 8, where Suricata first appears.
 > **Leaves behind:** a rules file, a hunt script or notebook, and a written report. Nothing on the lab fleet is changed. Everything runs against capture files.
 > **Reset:** delete your `out/` folders and re-copy the pcaps. Nothing to restore.
-> **Your computer:** One small Ubuntu VM (2 GB of RAM, about 20 GB of disk) on a computer with 8 GB of RAM or more. See the [Hardware and Resource Guide](../../Lab%20Foundations/Hardware%20and%20Resource%20Guide.md).
+> **Your computer:** One small Ubuntu VM (2 GB of RAM, about 20 GB of disk) on a computer with 8 GB of RAM or more. See the [Hardware and Resource Guide](../../Lab%20Foundations/01%20Hardware%20and%20Resource%20Guide.md).
 > **Status:** Beta. [What that means, and how to report a problem](#status-and-reporting-problems).
 
 ## New to beacons?
 
-Read **[What Is a Beacon?](What%20Is%20a%20Beacon.md)** before Part 2. It explains command-and-control, why implants check in on a timer, what sleep and jitter are, and why legitimate software looks just as regular.
+Read **[What Is a Beacon?](02%20What%20Is%20a%20Beacon.md)** before Part 2. It explains command-and-control, why implants check in on a timer, what sleep and jitter are, and why legitimate software looks just as regular.
 
 ## Why captures, not live traffic?
 
@@ -35,7 +35,7 @@ Reading a capture file is the safest and most repeatable way to learn detection.
 
 ### Part 1. Write five rules
 
-New to Suricata rules? Read the **[Suricata Rule Primer](Suricata%20Rule%20Primer.md)** first. It covers rule anatomy, the keywords you need and a tested worked example. Then, using the captures `pcap/05-scan.pcap` and `pcap/06-incident.pcap` (copies of the Packet Watch captures), write Suricata rules that detect:
+New to Suricata rules? Read the **[Suricata Rule Primer](03%20Suricata%20Rule%20Primer.md)** first. It covers rule anatomy, the keywords you need and a tested worked example. Then, using the captures `pcap/05-scan.pcap` and `pcap/06-incident.pcap` (copies of the Packet Watch captures), write Suricata rules that detect:
 
 1. a **port scan** (one source, many fresh connections, very fast)
 2. **cleartext credentials**, in an HTTP form post *and* in an FTP login
@@ -72,7 +72,7 @@ Put the report in your **Public Learning Log** repo. Everything here is fictiona
 
 ## Check your work
 
-When you have your own answers, compare them with the **[Answer Key](Answer%20Key.md)**. It lists what each rule should do on each capture, explains the false positives in `07-hunt.pcap`, and names the beacon. Try first: the learning is in getting stuck.
+When you have your own answers, compare them with the **[Answer Key](06%20Answer%20Key.md)**. It lists what each rule should do on each capture, explains the false positives in `07-hunt.pcap`, and names the beacon. Try first: the learning is in getting stuck.
 
 ## Stuck?
 
@@ -94,6 +94,6 @@ When you have your own answers, compare them with the **[Answer Key](Answer%20Ke
 
 ## Status and reporting problems
 
-**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
+**Status: Beta.** This lab is built and its files have been checked, but it has not yet been run end to end on fresh VMs by someone following only the written guide. Menu names, output and timings may differ from what you see. [Lab Status and Reporting Problems](../../Lab%20Foundations/08%20Lab%20Status%20and%20Reporting%20Problems.md) says what has been checked so far and what "Tested" will mean.
 
 **Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BDetection%20and%20Beaconing%5D%20) (a free GitHub account is enough). Say which module or step, what you expected, what happened, and which computer and VirtualBox version you use. Paste a short piece of the error text. **Never post passwords, license keys or details of your real network.**

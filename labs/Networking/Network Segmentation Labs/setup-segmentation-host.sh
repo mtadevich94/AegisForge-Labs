@@ -111,7 +111,7 @@ fi
 say "Checking that the firewall (${GW}) answers..."
 if ! ping -c 2 -W 2 "$GW" >/dev/null 2>&1; then
   echo "  !! Cannot ping ${GW}. Is FW01 running, and is this VM's adapter on the right internal network?" >&2
-  echo "     See 'Segmentation Lab Troubleshooting.md' -> 'Nothing can reach the firewall'." >&2
+  echo "     See '04 Segmentation Lab Troubleshooting.md' -> 'Nothing can reach the firewall'." >&2
   exit 1
 fi
 echo "  ok: ${GW} is reachable"

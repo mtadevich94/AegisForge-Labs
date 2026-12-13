@@ -6,7 +6,7 @@
 # Tested with Suricata 7.0.3 on Ubuntu 24.04, replaying the Packet Watch captures
 # and 07-hunt.pcap:
 #     suricata -r <pcap> -S night-watch-reference.rules -l out -k none
-# See "Answer Key.md" for the results table.
+# See "06 Answer Key.md" for the results table.
 #
 # sid range 9100001-9100099 is reserved for this lab. Local rules normally live
 # in 1000000-1999999; the lab uses its own range so you can tell them apart.

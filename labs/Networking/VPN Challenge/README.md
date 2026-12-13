@@ -73,10 +73,10 @@ flowchart LR
 
 | File | What it is |
 |---|---|
-| **Outpost Setup.md** | Build FW02 and OUTPOST01, connect them, snapshot |
-| **Outpost Guide.md** | The lab: eight modules |
-| **Outpost Answer Key.md** | Check your work *after* you try |
-| **VPN Report Template.md** | The deliverable |
+| **01 Outpost Setup.md** | Build FW02 and OUTPOST01, connect them, snapshot |
+| **02 Outpost Guide.md** | The lab: eight modules |
+| **03 VPN Report Template.md** | The deliverable |
+| **04 Outpost Answer Key.md** | Check your work *after* you try |
 
 ## Safety — please read
 
@@ -91,6 +91,6 @@ Written against **OPNsense Community Edition 26.x**. WireGuard and IPsec screens
 
 ## Status and reporting problems
 
-**Status: Beta, untested.** This draft has not been run on fresh VMs. Menu paths, field names and expected output may differ. [Lab Status and Reporting Problems](../../Lab%20Foundations/Lab%20Status%20and%20Reporting%20Problems.md) explains what "Tested" will mean.
+**Status: Beta, untested.** This draft has not been run on fresh VMs. Menu paths, field names and expected output may differ. [Lab Status and Reporting Problems](../../Lab%20Foundations/08%20Lab%20Status%20and%20Reporting%20Problems.md) explains what "Tested" will mean.
 
 **Found a problem?** [Open an issue on GitHub](https://github.com/mtadevich94/AegisForge-Labs/issues/new?title=%5BOutpost%20Road%5D%20). Say which module and step, what you expected, what happened, and your VirtualBox and OPNsense versions. **Never post keys, passwords or details of your real network.**

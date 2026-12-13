@@ -17,7 +17,7 @@
 #                    bottom for the real order.
 #
 # Zones (interface names):   wan, garrison, market, citadel
-# Addresses:                 see "Intended Policy.md". They match the Gatehouse lab.
+# Addresses:                 see "02 Intended Policy.md". They match the Gatehouse lab.
 #
 # This file is a DELIBERATELY FLAWED teaching ruleset. Do not use it on a
 # real network. You can syntax-check it safely with:   nft -c -f gatekeeper-ledger.nft
